@@ -34,7 +34,9 @@
     "satelliteDiameterKm": 0,
     "satelliteLabelText": "Mini",
     "satelliteLabelColor": "#5789ff",
-    "satelliteLabelSize": 12
+    "satelliteLabelSize": 12,
+    "satelliteMinutes": 120,
+    "satelliteFrameMs": 200
   },
   "pages": {
     "home": {

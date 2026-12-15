@@ -29,7 +29,9 @@
     "historyHours": 12,
     "refreshSeconds": 300,
     "preferMetar": true,
-    "liveBase": "https://raw.githubusercontent.com/monolipo/monolipo.github.io/mini-live"
+    "liveBase": "https://raw.githubusercontent.com/monolipo/monolipo.github.io/mini-live",
+    "satelliteBorders": true,
+    "satelliteDiameterKm": 450
   },
   "pages": {
     "home": {
@@ -474,7 +476,9 @@
           "text": "Imagem e controles da página AllSky original.",
           "span": 12,
           "url": "/allsky_mini.html",
-          "height": 820
+          "height": 820,
+          "span16": 9,
+          "allskyMode": "image"
         },
         {
           "id": "e8a1b21f5599",
@@ -491,7 +495,8 @@
               "label": "DSAT / INPE",
               "url": "https://www.cptec.inpe.br/dsat/"
             }
-          ]
+          ],
+          "span16": 7
         },
         {
           "id": "670d77933e04",
@@ -641,7 +646,8 @@
               "label": "Aviation Weather",
               "url": "https://aviationweather.gov/data/metar/"
             }
-          ]
+          ],
+          "span16": 10
         },
         {
           "id": "58de492c694e",

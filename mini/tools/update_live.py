@@ -41,20 +41,75 @@ def astro():
         obs.date=(start+dt.timedelta(hours=12)).astimezone(UTC).replace(tzinfo=None); phase=float(ephem.Moon(obs).phase)
         out.append({'date':date.isoformat(),'sunrise':event(ephem.Sun(),'next_rising'),'sunset':event(ephem.Sun(),'next_setting'),'moonrise':event(ephem.Moon(),'next_rising'),'moonset':event(ephem.Moon(),'next_setting'),'moonPhase':phase})
     dump('astro.json',{'updated':now.isoformat(),'days':out})
+def satellite_options():
+    d=CFG['dashboard']
+    def integer(key, default, lo, hi):
+        try:return min(hi,max(lo,int(d.get(key,default))))
+        except (ValueError,TypeError,OverflowError):return default
+    color=str(d.get('satelliteBorderColor','#ffff00'))
+    if not re.fullmatch(r'#[0-9a-fA-F]{6}',color):color='#ffff00'
+    return {'minutes':integer('satelliteMinutes',60,10,180),'diameter_km':integer('satelliteDiameterKm',0,0,5000),'borders':d.get('satelliteBorders') is True,'border_color':color,'frame_ms':integer('satelliteFrameMs',450,100,3000)}
+
+def scene_start(key):
+    m=re.search(r'_s(\d{13})\d*_',key)
+    if not m:raise ValueError('Unrecognized GOES scene time')
+    return dt.datetime.strptime(m.group(1),'%Y%j%H%M%S').replace(tzinfo=UTC)
+
+def satellite_grid(w,h,diameter, np, CRS, Transformer):
+    if not diameter:
+        lon_extent,lat_extent=5.5,3.5
+        xx,yy=np.meshgrid(np.linspace(LON-lon_extent,LON+lon_extent,w),np.linspace(LAT+lat_extent,LAT-lat_extent,h))
+        def project(lon,lat):return (np.asarray(lon)-LON+lon_extent)/(2*lon_extent)*(w-1),(LAT+lat_extent-np.asarray(lat))/(2*lat_extent)*(h-1)
+        return xx,yy,project
+    # Local azimuthal equidistant projection. Diameter = horizontal ground distance through centre.
+    local=CRS.from_proj4(f'+proj=aeqd +lat_0={LAT} +lon_0={LON} +datum=WGS84 +units=m +no_defs')
+    forward=Transformer.from_crs('EPSG:4326',local,always_xy=True);inverse=Transformer.from_crs(local,'EPSG:4326',always_xy=True)
+    dx=diameter*500.0;dy=dx*(h-1)/(w-1)
+    x,y=np.meshgrid(np.linspace(-dx,dx,w),np.linspace(dy,-dy,h));xx,yy=inverse.transform(x,y)
+    def project(lon,lat):
+        a,b=forward.transform(lon,lat);return (np.asarray(a)+dx)/(2*dx)*(w-1),(dy-np.asarray(b))/(2*dy)*(h-1)
+    return xx,yy,project
+
+def state_border_overlay(w,h,project,color,np,Image,ImageDraw):
+    # Official simplified state polygons. Fail explicitly rather than invent boundaries.
+    r=S.get('https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR',params={'formato':'application/vnd.geo+json','qualidade':'intermediaria','intrarregiao':'UF'},timeout=45);r.raise_for_status();data=r.json()
+    features=data.get('features',[])
+    if len(features)<27:raise ValueError('IBGE state boundaries incomplete')
+    overlay=Image.new('RGBA',(w,h));draw=ImageDraw.Draw(overlay)
+    for feature in features:
+        geom=feature.get('geometry') or {};coords=geom.get('coordinates',[])
+        polys=[coords] if geom.get('type')=='Polygon' else coords if geom.get('type')=='MultiPolygon' else []
+        for polygon in polys:
+            for ring in polygon:
+                if len(ring)<2:continue
+                arr=np.asarray(ring,dtype=float);px,py=project(arr[:,0],arr[:,1]);pts=[]
+                for a,b in zip(px,py):
+                    if math.isfinite(a) and math.isfinite(b):pts.append((float(a),float(b)))
+                    else:
+                        if len(pts)>1:draw.line(pts,fill=color,width=2)
+                        pts=[]
+                if len(pts)>1:draw.line(pts,fill=color,width=2)
+    return overlay
+
 def satellite():
     import numpy as np
     from PIL import Image, ImageDraw
     from netCDF4 import Dataset
     from pyproj import CRS, Transformer
-    bucket='https://noaa-goes19.s3.amazonaws.com'; keys=[]
-    for offset in range(3):
+    opts=satellite_options();bucket='https://noaa-goes19.s3.amazonaws.com'; keys=[]
+    for offset in range(max(3,math.ceil(opts['minutes']/60)+2)):
         t=now-dt.timedelta(hours=offset);prefix=f'ABI-L2-CMIPF/{t:%Y}/{t:%j}/{t:%H}/OR_ABI-L2-CMIPF-M6C13'
         res=S.get(bucket,params={'list-type':'2','prefix':prefix},timeout=30);res.raise_for_status();root=ET.fromstring(res.content);keys.extend(x.text for x in root.findall('.//{*}Key') if x.text and x.text.endswith('.nc'))
-    keys=sorted(set(keys))[-6:];frames=[];times=[]
+    keys=sorted(set(keys),key=scene_start);frames=[];times=[]
     if not keys:raise ValueError('No GOES-19 C13 scenes found')
-    # Equirectangular target grid centred on Mini. Transform each pixel into GOES fixed grid.
-    w,h=720,450; lon_extent=5.5; lat_extent=3.5
-    lons=np.linspace(LON-lon_extent,LON+lon_extent,w);lats=np.linspace(LAT+lat_extent,LAT-lat_extent,h);xx,yy=np.meshgrid(lons,lats)
+    last=scene_start(keys[-1]); cutoff=last-dt.timedelta(minutes=opts['minutes'])
+    # Nominal 10-minute cadence: 60 minutes = six scenes, with gaps preserved.
+    keys=[key for key in keys if cutoff<scene_start(key)<=last][-math.ceil(opts['minutes']/10):]
+    w,h=720,450;xx,yy,project=satellite_grid(w,h,opts['diameter_km'],np,CRS,Transformer)
+    overlay=None
+    if opts['borders']:
+        try:overlay=state_border_overlay(w,h,project,opts['border_color'],np,Image,ImageDraw)
+        except Exception as exc:print(f'::warning::IBGE boundaries unavailable: {exc}')
     for key in keys:
         with tempfile.TemporaryDirectory() as td:
             f=pathlib.Path(td)/'scene.nc'
@@ -70,9 +125,10 @@ def satellite():
                 x0,x1=int(ix.min()),int(ix.max())+1;y0,y1=int(iy.min()),int(iy.max())+1;cm=ds.variables['CMI'][y0:y1,x0:x1];a=np.ma.filled(cm,np.nan)[iy-y0,ix-x0];a=np.where(valid,a,np.nan)
                 # Cold cloud tops appear bright. Values are brightness temperature, not air temperature.
                 pix=np.nan_to_num(np.clip((310-a)/125*255,0,255),nan=0).astype('uint8');im=Image.fromarray(pix).convert('RGB');t=dt.datetime.fromisoformat(str(ds.time_coverage_start).replace('Z','+00:00'));times.append(t.isoformat())
+            if overlay is not None:im.paste(overlay,(0,0),overlay)
             draw=ImageDraw.Draw(im);cx,cy=(w-1)/2,(h-1)/2;draw.ellipse((cx-6,cy-6,cx+6,cy+6),fill='#ff2929',outline='white',width=1);draw.text((cx+10,cy-7),'MINI',fill='#ff5757',stroke_width=1,stroke_fill='black')
-            draw.rectangle((0,0,w,26),fill='#071321');draw.text((9,7),f'GOES-19 | ABI C13 | {t:%d/%m/%Y %H:%M} UTC',fill='white');draw.rectangle((0,h-22,w,h),fill='#071321');draw.text((9,h-16),'NOAA/NODD | infravermelho 10.3 um | norte para cima',fill='white');frames.append(im)
-    temp=OUT/'goes.tmp.gif';frames[0].save(temp,save_all=True,append_images=frames[1:],duration=[450]*(len(frames)-1)+[900],loop=0,optimize=True);temp.replace(OUT/'goes.gif');dump('satellite.json',{'latest':times[-1],'frames':times,'latitude':LAT,'longitude':LON,'source':'NOAA/NODD GOES-19 ABI C13'})
+            draw.rectangle((0,0,w,26),fill='#071321');draw.text((9,7),f'GOES-19 | ABI C13 | {t:%d/%m/%Y %H:%M} UTC',fill='white');draw.rectangle((0,h-22,w,h),fill='#071321');draw.text((9,h-16),'NOAA/NODD | IR 10.3 um | norte para cima'+(f" | {opts['diameter_km']} km" if opts['diameter_km'] else '')+(' | limites IBGE' if overlay is not None else ''),fill='white');frames.append(im)
+    temp=OUT/'goes.tmp.gif';frames[0].save(temp,save_all=True,append_images=frames[1:],duration=[opts['frame_ms']]*(len(frames)-1)+[2*opts['frame_ms']],loop=0,optimize=True);temp.replace(OUT/'goes.gif');dump('satellite.json',{'latest':times[-1],'frames':times,'latitude':LAT,'longitude':LON,'source':'NOAA/NODD GOES-19 ABI C13','settings':opts,'borders_rendered':overlay is not None,'generated':dt.datetime.now(UTC).isoformat()})
 if __name__=='__main__':
     import sys
     failed=[]

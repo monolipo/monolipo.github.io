@@ -477,7 +477,7 @@
           "span": 12,
           "url": "/allsky_mini.html",
           "height": 820,
-          "span16": 9,
+          "span16": 8,
           "allskyMode": "image"
         },
         {
@@ -496,7 +496,7 @@
               "url": "https://www.cptec.inpe.br/dsat/"
             }
           ],
-          "span16": 7
+          "span16": 8
         },
         {
           "id": "670d77933e04",
@@ -811,5 +811,7 @@
         }
       ]
     }
-  }
+  },
+  "brandImage": "media/05po8c5-logo.png",
+  "brandSize": 56
 }

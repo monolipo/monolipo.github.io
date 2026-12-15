@@ -44,7 +44,7 @@
           "type": "card",
           "title": "O Miniobservatório",
           "text": "Inaugurado em 30 de outubro de 2003, o Miniobservatório integra a Divisão de Astrofísica do INPE. Sua implantação esteve ligada ao projeto Telescópios na Escola. A infraestrutura atende atividades de pesquisa, formação em técnicas observacionais e divulgação científica.",
-          "span": 7,
+          "span": 6,
           "tag": "Desde 2003",
           "links": [
             {
@@ -58,7 +58,7 @@
           "type": "card",
           "title": "O prédio",
           "text": "Imagem do portal institucional do INPE.",
-          "span": 5,
+          "span": 6,
           "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/miniobservatorio-astronomico/repositorio-de-imagens/miniobservatorioastbanner.jpg/@@images/7a65fb59-f343-444b-94cf-b479e4938c27.jpeg",
           "imageSlot": true,
           "fit": "contain",
@@ -472,7 +472,7 @@
           "type": "allsky",
           "title": "AllSky · Miniobservatório",
           "text": "Imagem e controles da página AllSky original.",
-          "span": 8,
+          "span": 12,
           "url": "/allsky_mini.html",
           "height": 820
         },
@@ -481,7 +481,7 @@
           "type": "satellite",
           "title": "GOES-19 · infravermelho",
           "text": "Animação regional do canal 13. Ponto vermelho: Miniobservatório. Dados NOAA.",
-          "span": 4,
+          "span": 12,
           "links": [
             {
               "label": "Dados NOAA",
@@ -648,7 +648,7 @@
           "type": "ephemeris",
           "title": "Sol e Lua",
           "text": "",
-          "span": 6
+          "span": 12
         },
         {
           "id": "061a0e4aab2c",
@@ -694,7 +694,7 @@
           "imageSlot": true,
           "imageHeight": 190,
           "imageWidth": 34,
-          "fit": "contain",
+          "fit": "cover",
           "caption": "Foto: portal do INPE.",
           "links": [
             {
@@ -705,7 +705,8 @@
               "label": "Currículo Lattes",
               "url": "https://lattes.cnpq.br/8944689376916651"
             }
-          ]
+          ],
+          "imageAlign": "center"
         },
         {
           "id": "74a1c0f041f0",
@@ -717,7 +718,7 @@
           "imageSlot": true,
           "imageHeight": 190,
           "imageWidth": 34,
-          "fit": "contain",
+          "fit": "cover",
           "links": [
             {
               "label": "Currículo Lattes",
@@ -727,7 +728,11 @@
               "label": "Site profissional",
               "url": "https://monolipo.github.io/"
             }
-          ]
+          ],
+          "image": "media/22qusum-Ted_Profile.jpeg",
+          "hidden": false,
+          "imagePosition": "",
+          "imageAlign": "center"
         },
         {
           "id": "abbc3233daf7",
@@ -753,19 +758,6 @@
       "theme": {},
       "blocks": [
         {
-          "id": "0276882547b7",
-          "type": "card",
-          "title": "Dr. André de Castro Milone",
-          "text": "andre.milone@inpe.br",
-          "span": 6,
-          "links": [
-            {
-              "label": "Enviar e-mail",
-              "url": "mailto:andre.milone@inpe.br"
-            }
-          ]
-        },
-        {
           "id": "6f70aa6840c6",
           "type": "card",
           "title": "Dr. Ted Leandro de Almeida",
@@ -775,6 +767,19 @@
             {
               "label": "Enviar e-mail",
               "url": "mailto:leandro.almeida@inpe.br"
+            }
+          ]
+        },
+        {
+          "id": "0276882547b7",
+          "type": "card",
+          "title": "Dr. André de Castro Milone",
+          "text": "andre.milone@inpe.br",
+          "span": 6,
+          "links": [
+            {
+              "label": "Enviar e-mail",
+              "url": "mailto:andre.milone@inpe.br"
             }
           ]
         },
@@ -789,7 +794,7 @@
           "id": "ef46687c6633",
           "type": "card",
           "title": "Créditos",
-          "text": "Concepção, desenvolvimento e manutenção: Dr. Ted Leandro de Almeida. Todos os direitos reservados ao conteúdo autoral. Imagens e dados de terceiros conservam seus créditos e licenças originais. Página de divulgação hospedada no site profissional do pesquisador.",
+          "text": "Concepção, desenvolvimento e manutenção: Dr. Ted Leandro de Almeida. Todos os direitos reservados ao conteúdo autoral. Imagens e dados de terceiros conservam seus créditos e licenças originais. ",
           "span": 6,
           "links": [
             {

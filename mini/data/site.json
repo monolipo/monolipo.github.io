@@ -31,7 +31,7 @@
     "preferMetar": true,
     "liveBase": "https://raw.githubusercontent.com/monolipo/monolipo.github.io/mini-live",
     "satelliteBorders": true,
-    "satelliteDiameterKm": 450
+    "satelliteDiameterKm": 0
   },
   "pages": {
     "home": {

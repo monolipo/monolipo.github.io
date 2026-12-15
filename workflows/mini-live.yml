@@ -1,0 +1,49 @@
+name: MINI public weather and satellite
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: mini-live-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install public-data processing libraries
+        run: pip install requests numpy pillow netCDF4 pyproj ephem
+      - name: Retain previous successful data when a provider is offline
+        run: |
+          mkdir -p "$RUNNER_TEMP/mini-live"
+          if git fetch origin mini-live; then
+            for f in metar.json astro.json satellite.json goes.gif; do
+              if git cat-file -e "FETCH_HEAD:$f" 2>/dev/null; then
+                git show "FETCH_HEAD:$f" > "$RUNNER_TEMP/mini-live/$f"
+              fi
+            done
+          fi
+      - name: Fetch and generate public data
+        env:
+          MINI_OUTPUT: ${{ runner.temp }}/mini-live
+        run: python mini/tools/update_live.py
+      - name: Publish only public products on dedicated branch
+        run: |
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config --local user.name 'github-actions[bot]'
+          git checkout --orphan mini-live-output
+          git rm -rf .
+          for f in metar.json astro.json satellite.json goes.gif; do
+            if [ -f "$RUNNER_TEMP/mini-live/$f" ]; then
+              cp "$RUNNER_TEMP/mini-live/$f" .
+              git add -- "$f"
+            fi
+          done
+          git commit -m 'Refresh public MINI weather products'
+          git push origin HEAD:refs/heads/mini-live --force

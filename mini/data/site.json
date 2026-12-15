@@ -1,0 +1,804 @@
+{
+  "schema": 1,
+  "brand": "Miniobservatório",
+  "brandSub": "ASTROFÍSICA · INPE",
+  "footer": "© 2026 Dr. Ted Leandro de Almeida. Todos os direitos reservados ao conteúdo autoral.",
+  "theme": {
+    "bg": "#071321",
+    "panel": "#102437",
+    "text": "#f0f5f9",
+    "muted": "#a9becd",
+    "accent": "#73d8d3",
+    "line": "#294459",
+    "font": "system-ui, sans-serif",
+    "size": 16,
+    "radius": 16,
+    "max": 1320
+  },
+  "categories": [
+    "Nebulosas",
+    "Galáxias",
+    "Aglomerados",
+    "Planetas",
+    "Sol",
+    "Composições"
+  ],
+  "dashboard": {
+    "latitude": -23.209107,
+    "longitude": -45.862162,
+    "historyHours": 12,
+    "refreshSeconds": 300,
+    "preferMetar": true,
+    "liveBase": "https://raw.githubusercontent.com/monolipo/monolipo.github.io/mini-live"
+  },
+  "pages": {
+    "home": {
+      "nav": "Início",
+      "title": "Miniobservatório Astronômico do INPE",
+      "intro": "Um espaço dedicado à observação do céu, à pesquisa em astrofísica, à formação de estudantes e à divulgação científica.",
+      "kicker": "MINI · INPE",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "bf7eea4a63e3",
+          "type": "card",
+          "title": "O Miniobservatório",
+          "text": "Inaugurado em 30 de outubro de 2003, o Miniobservatório integra a Divisão de Astrofísica do INPE. Sua implantação esteve ligada ao projeto Telescópios na Escola. A infraestrutura atende atividades de pesquisa, formação em técnicas observacionais e divulgação científica.",
+          "span": 7,
+          "tag": "Desde 2003",
+          "links": [
+            {
+              "label": "História institucional",
+              "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/miniobservatorio-astronomico"
+            }
+          ]
+        },
+        {
+          "id": "cb251d0e4ed8",
+          "type": "card",
+          "title": "O prédio",
+          "text": "Imagem do portal institucional do INPE.",
+          "span": 5,
+          "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/miniobservatorio-astronomico/repositorio-de-imagens/miniobservatorioastbanner.jpg/@@images/7a65fb59-f343-444b-94cf-b479e4938c27.jpeg",
+          "imageSlot": true,
+          "fit": "contain",
+          "imageHeight": 200,
+          "caption": "Fonte: INPE. Imagem institucional externa.",
+          "links": [
+            {
+              "label": "Portal do Mini",
+              "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/miniobservatorio-astronomico"
+            }
+          ]
+        },
+        {
+          "id": "3f1a7264f1bd",
+          "type": "card",
+          "title": "Localização",
+          "text": "Av. dos Astronautas, 1758, Jardim da Granja\nSão José dos Campos, SP, Brasil. CEP 12227-010.\nLatitude: 23° 12′ 32″ S\nLongitude: 45° 51′ 43″ W\nAltitude: 620 m (levantamento institucional de 2003).",
+          "span": 6,
+          "tag": "Sede do INPE",
+          "links": [
+            {
+              "label": "Localização no mapa",
+              "url": "https://www.openstreetmap.org/?mlat=-23.209107&mlon=-45.862162#map=17/-23.209107/-45.862162"
+            }
+          ]
+        },
+        {
+          "id": "fe6b4fca1ef1",
+          "type": "card",
+          "title": "Observe o céu",
+          "text": "Acompanhe a câmera AllSky e as condições meteorológicas da região. Consulte também a instrumentação e os registros de atividades.",
+          "span": 6,
+          "tag": "Monitoramento",
+          "links": [
+            {
+              "label": "Dashboard",
+              "url": "/mini/dashboard/"
+            },
+            {
+              "label": "Equipamentos",
+              "url": "/mini/equipamentos/"
+            },
+            {
+              "label": "Galeria",
+              "url": "/mini/galeria/"
+            }
+          ]
+        }
+      ]
+    },
+    "equipamentos": {
+      "nav": "Equipamentos",
+      "title": "Instrumentação",
+      "intro": "O conjunto óptico e os instrumentos utilizados nas atividades de observação e formação.",
+      "kicker": "MINI · INPE",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "8eca8ce15074",
+          "type": "section",
+          "title": "Equipamentos atuais",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "3095dd9974a1",
+          "type": "card",
+          "title": "Celestron C11",
+          "text": "Schmidt-Cassegrain de 279,4 mm de abertura. Distância focal nominal de 2800 mm, f/10.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "d33cfe64795c",
+          "type": "card",
+          "title": "Paramount MyT",
+          "text": "Montagem equatorial germânica motorizada, utilizada com TheSky Pro e interface ASCOM.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "c5cb526be228",
+          "type": "card",
+          "title": "ZWO ASI2600MM Pro",
+          "text": "Câmera científica CMOS monocromática refrigerada. Sensor de 6248 × 4176 pixels de 3,76 µm. Escala nominal de 0,277″/pixel em f/10.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "95938c89a512",
+          "type": "card",
+          "title": "Roda de filtros ZWO",
+          "text": "Sete posições configuradas no CSOTG: Sloan g′, r′, i′, z-s′, Hα, [O III] e [S II]. Confirmar a instalação física de todos os filtros.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "4f335bf2f461",
+          "type": "card",
+          "title": "Guiagem off-axis",
+          "text": "Câmera ZWO ASI120MM Mini para guiagem e acompanhamento do campo.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "7c00f6e05a3d",
+          "type": "card",
+          "title": "SGS 2.0 e SBIG ST-7",
+          "text": "Espectrógrafo de baixa resolução com detector CCD. Configuração de rede de 150 linhas/mm utilizada em atividades espectroscópicas.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "b931b4041bc4",
+          "type": "card",
+          "title": "Câmera AllSky",
+          "text": "ZWO ASI678MC com lente de grande campo, destinada ao monitoramento do céu.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "bd6148e594cf",
+          "type": "card",
+          "title": "Redutor focal",
+          "text": "Acessório óptico para ampliar o campo de visada. Configuração f/6,3 quando aplicável.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "d5541b136030",
+          "type": "card",
+          "title": "CSOTG",
+          "text": "Software de aquisição, acompanhamento do telescópio, instrumentação e planejamento observacional. Não oferece acesso ao controle pelo site público.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "54bb8169b406",
+          "type": "section",
+          "title": "Equipamentos anteriores",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "4c5e0558f80d",
+          "type": "card",
+          "title": "Losmandy G11",
+          "text": "Montagem equatorial germânica utilizada antes da Paramount MyT.",
+          "span": 4,
+          "tag": "Histórico",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "6c8de701b27e",
+          "type": "card",
+          "title": "Sistema CCD e lunetas guias",
+          "text": "Conjunto histórico descrito no portal do INPE, incluindo câmera CCD, filtros, focalizador e lunetas guias.",
+          "span": 4,
+          "tag": "Histórico",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        }
+      ]
+    },
+    "galeria": {
+      "nav": "Galeria",
+      "title": "Galeria de imagens",
+      "intro": "Registros do céu organizados por objeto e técnica. Os espaços iniciais aguardam imagens e metadados das observações atuais.",
+      "kicker": "MINI · INPE",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "750ffc1db7d3",
+          "type": "photo",
+          "title": "M71 · Aglomerado globular",
+          "category": "Aglomerados",
+          "tag": "Acervo histórico",
+          "span": 6,
+          "text": "Acervo histórico. C11 e CCD ST7XE, 28/09/2004. 10 exposições de 10 s.",
+          "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/divisao-astrofisica/miniobservatorio-astronomico/repositorio-de-imagens/1_grande_agl.jpg",
+          "imageHeight": 245,
+          "fit": "contain",
+          "caption": "Crédito: André Milone e Rafael Teixeira / INPE.",
+          "links": [
+            {
+              "label": "Ficha original",
+              "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/miniobservatorio-astronomico/aglomerados-de-estrelas"
+            }
+          ]
+        },
+        {
+          "id": "491ef2fe68df",
+          "type": "photo",
+          "title": "M27 · Nebulosa do Haltere",
+          "category": "Nebulosas",
+          "tag": "Acervo histórico",
+          "span": 6,
+          "text": "Acervo histórico. C11 e CCD ST7XE, 23/09/2004. 20 exposições de 30 s.",
+          "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/divisao-astrofisica/miniobservatorio-astronomico/repositorio-de-imagens/1_grande_neb.jpg",
+          "imageHeight": 245,
+          "fit": "contain",
+          "caption": "Crédito: André Milone e Rafael Teixeira / INPE.",
+          "links": [
+            {
+              "label": "Ficha original",
+              "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/miniobservatorio-astronomico/nebulosas"
+            }
+          ]
+        },
+        {
+          "id": "eb3b3d838775",
+          "type": "photo",
+          "title": "M42 · Nebulosa de Órion",
+          "text": "Espaço reservado para imagem obtida no Mini. Adicione a data, os filtros, a exposição e o crédito.",
+          "span": 4,
+          "category": "Nebulosas",
+          "tag": "Nebulosas",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225
+        },
+        {
+          "id": "fabd397cda95",
+          "type": "photo",
+          "title": "M83 · Galáxia do Cata-vento Austral",
+          "text": "Espaço reservado para imagem obtida no Mini. Adicione a data, os filtros, a exposição e o crédito.",
+          "span": 4,
+          "category": "Galáxias",
+          "tag": "Galáxias",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225
+        },
+        {
+          "id": "d3099bb22de0",
+          "type": "photo",
+          "title": "47 Tucanae · Aglomerado globular",
+          "text": "Espaço reservado para imagem obtida no Mini. Adicione a data, os filtros, a exposição e o crédito.",
+          "span": 4,
+          "category": "Aglomerados",
+          "tag": "Aglomerados",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225
+        },
+        {
+          "id": "b0d3ff278a14",
+          "type": "photo",
+          "title": "Júpiter",
+          "text": "Espaço reservado para imagem obtida no Mini. Adicione a data, os filtros, a exposição e o crédito.",
+          "span": 4,
+          "category": "Planetas",
+          "tag": "Planetas",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225
+        },
+        {
+          "id": "842bb2403512",
+          "type": "photo",
+          "title": "Fotosfera solar",
+          "text": "Espaço reservado para imagem obtida no Mini. Adicione a data, os filtros, a exposição e o crédito.",
+          "span": 4,
+          "category": "Sol",
+          "tag": "Sol",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225
+        },
+        {
+          "id": "cad3e6f6c622",
+          "type": "photo",
+          "title": "Composição multibanda",
+          "text": "Espaço reservado para imagem obtida no Mini. Adicione a data, os filtros, a exposição e o crédito.",
+          "span": 4,
+          "category": "Composições",
+          "tag": "Composições",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225
+        },
+        {
+          "id": "7af9ee7630ce",
+          "type": "card",
+          "title": "Acervo histórico",
+          "text": "A galeria institucional reúne imagens CCD realizadas no Miniobservatório em épocas anteriores.",
+          "span": 12,
+          "links": [
+            {
+              "label": "Consultar acervo",
+              "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/miniobservatorio-astronomico/galeria-de-imagens"
+            }
+          ]
+        }
+      ]
+    },
+    "eventos": {
+      "nav": "Eventos",
+      "title": "Eventos e atividades",
+      "intro": "Observação, ensino e aproximação entre a comunidade e a astronomia.",
+      "kicker": "MINI · INPE",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "3ec6dfa8e9ba",
+          "type": "section",
+          "title": "Próximos eventos",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "4499a3277278",
+          "type": "card",
+          "title": "Agenda",
+          "text": "Novas atividades serão divulgadas aqui após confirmação de datas e condições de participação.",
+          "span": 12
+        },
+        {
+          "id": "13a5cd191c20",
+          "type": "section",
+          "title": "Atividades realizadas",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "4111ddf54228",
+          "type": "card",
+          "title": "CIAA 2026",
+          "text": "Atividade no Miniobservatório durante o Curso de Introdução à Astronomia e Astrofísica.",
+          "span": 4,
+          "tag": "2026",
+          "imageSlot": true,
+          "links": [
+            {
+              "label": "Programa",
+              "url": "https://www.gov.br/inpe/pt-br/eventos/ciaa-2026/programa"
+            }
+          ]
+        },
+        {
+          "id": "f7f382874577",
+          "type": "card",
+          "title": "INPE Portas Abertas 2026",
+          "text": "Atividade de divulgação com observação solar, condicionada ao tempo e à programação do evento.",
+          "span": 4,
+          "tag": "2026",
+          "imageSlot": true,
+          "links": [
+            {
+              "label": "Programação institucional",
+              "url": "https://www.gov.br/inpe/pt-br/eventos/inpe-portas-abertas-2026/miniobservatorio-astronomico"
+            }
+          ]
+        },
+        {
+          "id": "b4e92d8a85f8",
+          "type": "card",
+          "title": "Técnicas de Astrofísica Observacional",
+          "text": "Atividade prática de observação no âmbito da disciplina AST-203-4 da pós-graduação em Astrofísica do INPE.",
+          "span": 4,
+          "tag": "2026.2",
+          "imageSlot": true,
+          "links": [
+            {
+              "label": "Página da disciplina",
+              "url": "https://monolipo.github.io/lectures/ast203_2026_ptbr.html"
+            }
+          ]
+        }
+      ]
+    },
+    "dashboard": {
+      "nav": "Dashboard",
+      "title": "Condições de observação",
+      "intro": "AllSky do Miniobservatório, observações do aeroporto de São José dos Campos e estimativas meteorológicas para a região.",
+      "kicker": "MINI · INPE",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "a83d2a12493c",
+          "type": "allsky",
+          "title": "AllSky · Miniobservatório",
+          "text": "Imagem e controles da página AllSky original.",
+          "span": 8,
+          "url": "/allsky_mini.html",
+          "height": 820
+        },
+        {
+          "id": "e8a1b21f5599",
+          "type": "satellite",
+          "title": "GOES-19 · infravermelho",
+          "text": "Animação regional do canal 13. Ponto vermelho: Miniobservatório. Dados NOAA.",
+          "span": 4,
+          "links": [
+            {
+              "label": "Dados NOAA",
+              "url": "https://www.noaa.gov/nodd/datasets"
+            },
+            {
+              "label": "DSAT / INPE",
+              "url": "https://www.cptec.inpe.br/dsat/"
+            }
+          ]
+        },
+        {
+          "id": "670d77933e04",
+          "type": "section",
+          "title": "Meteorologia",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "915240859705",
+          "type": "metric",
+          "title": "Temperatura",
+          "text": "",
+          "span": 4,
+          "metric": "temperature_2m",
+          "unit": "°C",
+          "decimals": 1,
+          "chartColor": "#ffb36f",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "613d4bd9f42c",
+          "type": "metric",
+          "title": "Umidade relativa",
+          "text": "",
+          "span": 4,
+          "metric": "relative_humidity_2m",
+          "unit": "%",
+          "decimals": 0,
+          "chartColor": "#69b9ff",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "31eb0b14a0ee",
+          "type": "metric",
+          "title": "Ponto de orvalho",
+          "text": "",
+          "span": 4,
+          "metric": "dew_point_2m",
+          "unit": "°C",
+          "decimals": 1,
+          "chartColor": "#85e6c4",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "8e304bb8beae",
+          "type": "metric",
+          "title": "Vento",
+          "text": "",
+          "span": 4,
+          "metric": "wind_speed_10m",
+          "unit": "km/h",
+          "decimals": 1,
+          "chartColor": "#73d8d3",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "057e02ba5c90",
+          "type": "metric",
+          "title": "Direção do vento",
+          "text": "",
+          "span": 4,
+          "metric": "wind_direction_10m",
+          "unit": "°",
+          "decimals": 0,
+          "chartColor": "#c2a5ff",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "e79be4f7dd20",
+          "type": "metric",
+          "title": "Rajadas",
+          "text": "",
+          "span": 4,
+          "metric": "wind_gusts_10m",
+          "unit": "km/h",
+          "decimals": 1,
+          "chartColor": "#a0b7f5",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "ec8b0039d52c",
+          "type": "metric",
+          "title": "Pressão reduzida / QNH",
+          "text": "",
+          "span": 4,
+          "metric": "pressure_msl",
+          "unit": "hPa",
+          "decimals": 1,
+          "chartColor": "#a9becd",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "7ca15c108e97",
+          "type": "metric",
+          "title": "Precipitação estimada",
+          "text": "",
+          "span": 4,
+          "metric": "precipitation",
+          "unit": "mm",
+          "decimals": 1,
+          "chartColor": "#5da5f9",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "92786dbae1cd",
+          "type": "metric",
+          "title": "Irradiância solar",
+          "text": "",
+          "span": 4,
+          "metric": "shortwave_radiation",
+          "unit": "W/m²",
+          "decimals": 0,
+          "chartColor": "#f6cf71",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "9e421557883d",
+          "type": "metric",
+          "title": "Índice UV",
+          "text": "",
+          "span": 4,
+          "metric": "uv_index",
+          "unit": "",
+          "decimals": 1,
+          "chartColor": "#e3a0dc",
+          "chart": true,
+          "source": "auto"
+        },
+        {
+          "id": "70460b0967f4",
+          "type": "metar",
+          "title": "METAR · SBSJ",
+          "text": "",
+          "span": 6,
+          "links": [
+            {
+              "label": "Aviation Weather",
+              "url": "https://aviationweather.gov/data/metar/"
+            }
+          ]
+        },
+        {
+          "id": "58de492c694e",
+          "type": "ephemeris",
+          "title": "Sol e Lua",
+          "text": "",
+          "span": 6
+        },
+        {
+          "id": "061a0e4aab2c",
+          "type": "card",
+          "title": "Sobre os dados",
+          "text": "AllSky: observação do Mini. METAR: observação aeroportuária, quando disponível. Open-Meteo: estimativas de modelos, não medições locais. A precipitação em milímetros, a irradiância e o UV são estimativas. Nuvens aparecem somente quando reportadas no METAR. Não há fonte de raios aeroportuária confirmada. Dados não devem ser usados como único critério de segurança operacional.",
+          "span": 12,
+          "links": [
+            {
+              "label": "Open-Meteo",
+              "url": "https://open-meteo.com/"
+            },
+            {
+              "label": "NOAA Aviation Weather",
+              "url": "https://aviationweather.gov/"
+            }
+          ]
+        }
+      ]
+    },
+    "equipe": {
+      "nav": "Equipe",
+      "title": "Equipe",
+      "intro": "Direção científica e colaboradores do Miniobservatório.",
+      "kicker": "MINI · INPE",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "12e81934639e",
+          "type": "section",
+          "title": "Direção",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "955efd46c98d",
+          "type": "card",
+          "title": "Dr. André de Castro Milone",
+          "text": "Pesquisador da Divisão de Astrofísica do INPE, doutor pela USP, com atuação em astrofísica estelar, espectroscopia e populações estelares. Fundador do Miniobservatório e responsável pelo projeto CNPq de aquisição dos novos equipamentos.",
+          "span": 6,
+          "tag": "Direção · Fundador",
+          "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/linhas-de-pesquisa/astrofisica-otica-e-no-infravermelho-oir/repositorio-de-imagens/874.jpg",
+          "imageSlot": true,
+          "imageHeight": 190,
+          "imageWidth": 34,
+          "fit": "contain",
+          "caption": "Foto: portal do INPE.",
+          "links": [
+            {
+              "label": "Perfil institucional",
+              "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/linhas-de-pesquisa/astrofisica-otica-e-no-infravermelho-oir/equipe-cientifica"
+            },
+            {
+              "label": "Currículo Lattes",
+              "url": "https://lattes.cnpq.br/8944689376916651"
+            }
+          ]
+        },
+        {
+          "id": "74a1c0f041f0",
+          "type": "card",
+          "title": "Dr. Ted Leandro de Almeida",
+          "text": "Pesquisador e docente do INPE, doutor em Física pela UFRN. Atua em exoplanetas, microlentes gravitacionais, técnicas observacionais e instrumentação astronômica.",
+          "span": 6,
+          "tag": "Direção",
+          "imageSlot": true,
+          "imageHeight": 190,
+          "imageWidth": 34,
+          "fit": "contain",
+          "links": [
+            {
+              "label": "Currículo Lattes",
+              "url": "https://lattes.cnpq.br/7278094197406927"
+            },
+            {
+              "label": "Site profissional",
+              "url": "https://monolipo.github.io/"
+            }
+          ]
+        },
+        {
+          "id": "abbc3233daf7",
+          "type": "section",
+          "title": "Bolsistas",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "204fef186835",
+          "type": "section",
+          "title": "Apoio Técnico",
+          "text": "",
+          "span": 12
+        }
+      ]
+    },
+    "contato": {
+      "nav": "Contato",
+      "title": "Contato",
+      "intro": "Para informações sobre atividades científicas, ensino e divulgação, entre em contato com a direção.",
+      "kicker": "MINI · INPE",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "0276882547b7",
+          "type": "card",
+          "title": "Dr. André de Castro Milone",
+          "text": "andre.milone@inpe.br",
+          "span": 6,
+          "links": [
+            {
+              "label": "Enviar e-mail",
+              "url": "mailto:andre.milone@inpe.br"
+            }
+          ]
+        },
+        {
+          "id": "6f70aa6840c6",
+          "type": "card",
+          "title": "Dr. Ted Leandro de Almeida",
+          "text": "leandro.almeida@inpe.br",
+          "span": 6,
+          "links": [
+            {
+              "label": "Enviar e-mail",
+              "url": "mailto:leandro.almeida@inpe.br"
+            }
+          ]
+        },
+        {
+          "id": "edc9c2542968",
+          "type": "card",
+          "title": "Endereço",
+          "text": "Instituto Nacional de Pesquisas Espaciais\nDivisão de Astrofísica\nAv. dos Astronautas, 1758, Jardim da Granja\nSão José dos Campos, SP, 12227-010",
+          "span": 6
+        },
+        {
+          "id": "ef46687c6633",
+          "type": "card",
+          "title": "Créditos",
+          "text": "Concepção, desenvolvimento e manutenção: Dr. Ted Leandro de Almeida. Todos os direitos reservados ao conteúdo autoral. Imagens e dados de terceiros conservam seus créditos e licenças originais. Página de divulgação hospedada no site profissional do pesquisador.",
+          "span": 6,
+          "links": [
+            {
+              "label": "Portal institucional",
+              "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/miniobservatorio-astronomico"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

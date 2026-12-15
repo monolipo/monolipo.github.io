@@ -771,9 +771,14 @@
       ]
     },
     "projects": {
-      "title": "Projects",
+      "title": "",
       "intro": "",
       "assignments": [
+        {
+          "title": "Miniobservatório Astronômico do INPE",
+          "link": "https://monolipo.github.io/mini/",
+          "tagline": "Instrumentação, atividades científicas e educacionais, galeria de observações e monitoramento das condições do céu no Miniobservatório Astronômico do INPE."
+        },
         {
           "title": "PLATO stellar-science collaboration",
           "link": "",
@@ -807,9 +812,14 @@
       ]
     },
     "projects_ptbr": {
-      "title": "Projetos",
+      "title": "",
       "intro": "",
       "assignments": [
+        {
+          "title": "INPE Astronomical Miniobservatory",
+          "link": "https://monolipo.github.io/mini/",
+          "tagline": "Instrumentation, research and educational activities, an image gallery and monitoring of sky conditions at INPE's Astronomical Miniobservatory."
+        },
         {
           "title": "Colaboração PLATO - área estelar",
           "link": "",

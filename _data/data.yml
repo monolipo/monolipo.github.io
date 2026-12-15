@@ -525,9 +525,12 @@ research_ptbr:
       link: ""
       tagline: "Fotometria, espectroscopia, séries temporais e ferramentas computacionais para grandes bases astronômicas."
 projects:
-  title: "Projects"
+  title: ""
   intro: ""
   assignments:
+    - title: "Miniobservatório Astronômico do INPE"
+      link: "https://monolipo.github.io/mini/"
+      tagline: "Instrumentação, atividades científicas e educacionais, galeria de observações e monitoramento das condições do céu no Miniobservatório Astronômico do INPE."
     - title: "PLATO stellar-science collaboration"
       link: ""
       tagline: "Stellar rotation and limb-darkening work in preparation for the PLATO mission."
@@ -547,9 +550,12 @@ projects:
       link: ""
       tagline: "Spitzer/IRS analysis of LIRGs and ULIRGs."
 projects_ptbr:
-  title: "Projetos"
+  title: ""
   intro: ""
   assignments:
+    - title: "INPE Astronomical Miniobservatory"
+      link: "https://monolipo.github.io/mini/"
+      tagline: "Instrumentation, research and educational activities, an image gallery and monitoring of sky conditions at INPE's Astronomical Miniobservatory."
     - title: "Colaboração PLATO - área estelar"
       link: ""
       tagline: "Trabalho com rotação estelar e escurecimento de limbo em preparação para a missão PLATO."

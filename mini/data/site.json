@@ -41,10 +41,12 @@
   "pages": {
     "home": {
       "nav": "Início",
-      "title": "Miniobservatório Astronômico do INPE",
+      "title": "Miniobservatório Astronômico",
       "intro": "Um espaço dedicado à observação do céu, à pesquisa em astrofísica, à formação de estudantes e à divulgação científica.",
-      "kicker": "MINI · INPE",
-      "theme": {},
+      "kicker": "MINI - INPE",
+      "theme": {
+        "font": ""
+      },
       "blocks": [
         {
           "id": "bf7eea4a63e3",
@@ -64,11 +66,11 @@
           "id": "cb251d0e4ed8",
           "type": "card",
           "title": "O prédio",
-          "text": "Imagem do portal institucional do INPE.",
+          "text": "Portal institucional do INPE.",
           "span": 6,
           "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/miniobservatorio-astronomico/repositorio-de-imagens/miniobservatorioastbanner.jpg/@@images/7a65fb59-f343-444b-94cf-b479e4938c27.jpeg",
           "imageSlot": true,
-          "fit": "contain",
+          "fit": "cover",
           "imageHeight": 200,
           "caption": "Fonte: INPE. Imagem institucional externa.",
           "links": [
@@ -114,7 +116,8 @@
             }
           ]
         }
-      ]
+      ],
+      "hideNav": false
     },
     "equipamentos": {
       "nav": "Equipamentos",
@@ -268,6 +271,22 @@
       "theme": {},
       "blocks": [
         {
+          "id": "eb3b3d838775",
+          "type": "photo",
+          "title": "M42 - Nebulosa de Órion",
+          "text": "Messier 42, mais conhecida como Nebulosa de Órion. Astrofotografia feita com os filtros SDSS-g', SDSS-r', SDSS-i' e H-alpha.",
+          "span": 4,
+          "category": "Nebulosas",
+          "tag": "Nebulosas",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 0,
+          "image": "media/o9y8trk-SA95_105_SDSS_ENHANCED_COLOR.png",
+          "span16": 16,
+          "minHeight": "",
+          "fit": "contain"
+        },
+        {
           "id": "750ffc1db7d3",
           "type": "photo",
           "title": "M71 · Aglomerado globular",
@@ -304,18 +323,6 @@
               "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/miniobservatorio-astronomico/nebulosas"
             }
           ]
-        },
-        {
-          "id": "eb3b3d838775",
-          "type": "photo",
-          "title": "M42 · Nebulosa de Órion",
-          "text": "Espaço reservado para imagem obtida no Mini. Adicione a data, os filtros, a exposição e o crédito.",
-          "span": 4,
-          "category": "Nebulosas",
-          "tag": "Nebulosas",
-          "imageSlot": true,
-          "placeholder": "Imagem a inserir",
-          "imageHeight": 225
         },
         {
           "id": "fabd397cda95",

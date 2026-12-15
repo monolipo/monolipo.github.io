@@ -32,7 +32,7 @@
     "liveBase": "https://raw.githubusercontent.com/monolipo/monolipo.github.io/mini-live",
     "satelliteBorders": true,
     "satelliteDiameterKm": 0,
-    "satelliteLabelText": "Mni",
+    "satelliteLabelText": "Mini",
     "satelliteLabelColor": "#5789ff",
     "satelliteLabelSize": 12
   },
@@ -517,7 +517,7 @@
           "metric": "temperature_2m",
           "unit": "°C",
           "decimals": 1,
-          "chartColor": "#ffb36f",
+          "chartColor": "#70c8ff",
           "chart": true,
           "source": "auto",
           "chartTickMode": "count",

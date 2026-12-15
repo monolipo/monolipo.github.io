@@ -31,7 +31,10 @@
     "preferMetar": true,
     "liveBase": "https://raw.githubusercontent.com/monolipo/monolipo.github.io/mini-live",
     "satelliteBorders": true,
-    "satelliteDiameterKm": 0
+    "satelliteDiameterKm": 0,
+    "satelliteLabelText": "Mni",
+    "satelliteLabelColor": "#5789ff",
+    "satelliteLabelSize": 12
   },
   "pages": {
     "home": {
@@ -484,7 +487,7 @@
           "id": "e8a1b21f5599",
           "type": "satellite",
           "title": "GOES-19 · infravermelho",
-          "text": "Animação regional do canal 13. Ponto vermelho: Miniobservatório. Dados NOAA.",
+          "text": "Animação regional do canal 13. Miniobservatório do INPE. Dados NOAA.",
           "span": 12,
           "links": [
             {
@@ -516,7 +519,10 @@
           "decimals": 1,
           "chartColor": "#ffb36f",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count",
+          "span16": 16,
+          "chartTickCount": 13
         },
         {
           "id": "613d4bd9f42c",
@@ -529,7 +535,8 @@
           "decimals": 0,
           "chartColor": "#69b9ff",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "31eb0b14a0ee",
@@ -542,7 +549,8 @@
           "decimals": 1,
           "chartColor": "#85e6c4",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "8e304bb8beae",
@@ -555,7 +563,8 @@
           "decimals": 1,
           "chartColor": "#73d8d3",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "057e02ba5c90",
@@ -568,7 +577,8 @@
           "decimals": 0,
           "chartColor": "#c2a5ff",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "e79be4f7dd20",
@@ -581,7 +591,8 @@
           "decimals": 1,
           "chartColor": "#a0b7f5",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "ec8b0039d52c",
@@ -594,7 +605,8 @@
           "decimals": 1,
           "chartColor": "#a9becd",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "7ca15c108e97",
@@ -607,7 +619,8 @@
           "decimals": 1,
           "chartColor": "#5da5f9",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "92786dbae1cd",
@@ -620,7 +633,8 @@
           "decimals": 0,
           "chartColor": "#f6cf71",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "9e421557883d",
@@ -633,7 +647,8 @@
           "decimals": 1,
           "chartColor": "#e3a0dc",
           "chart": true,
-          "source": "auto"
+          "source": "auto",
+          "chartTickMode": "count"
         },
         {
           "id": "70460b0967f4",
@@ -647,14 +662,15 @@
               "url": "https://aviationweather.gov/data/metar/"
             }
           ],
-          "span16": 10
+          "span16": 8
         },
         {
           "id": "58de492c694e",
           "type": "ephemeris",
           "title": "Sol e Lua",
           "text": "",
-          "span": 12
+          "span": 12,
+          "span16": 8
         },
         {
           "id": "061a0e4aab2c",

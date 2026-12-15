@@ -517,13 +517,13 @@
           "metric": "temperature_2m",
           "unit": "°C",
           "decimals": 1,
-          "chartColor": "#70c8ff",
+          "chartColor": "#ff9500",
           "chart": true,
           "source": "auto",
           "chartTickMode": "count",
           "span16": 16,
           "chartTickCount": 13,
-          "chartWidth": 100,
+          "chartWidth": 95,
           "chartHeight": 130
         },
         {

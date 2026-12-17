@@ -31,14 +31,86 @@ function startAllsky(b,el,generation,preview){
  select(annotated);
  if(!preview)allskyTimers.push(setInterval(refresh,clamp(b.allskyRefreshSeconds,5,3600,60)*1000));
 }
+// Studio: page backgrounds and forced AllSky simulation. Shared public engine, no private interfaces.
+let studioSimTimers=[], studioSimLoader=null, studioBackgroundCleanup=null;
+function studioClearExtras(){
+ studioSimTimers.forEach(clearInterval);studioSimTimers=[];
+ if(studioBackgroundCleanup){studioBackgroundCleanup();studioBackgroundCleanup=null;}
+}
+function studioSimulationEngine(preview){
+ if(typeof window.ASOTGLocalSimulation?.create==='function')return Promise.resolve(window.ASOTGLocalSimulation);
+ if(studioSimLoader)return studioSimLoader;
+ studioSimLoader=new Promise((resolve,reject)=>{
+  const script=document.createElement('script');script.async=true;
+  script.src=(preview?'https://monolipo.github.io':'')+'/assets/js/allsky-local-sim.js';
+  let timeout;const fail=()=>{clearTimeout(timeout);script.remove();reject(Error('Motor público da AllSky não disponível.'));};
+  script.onload=()=>{clearTimeout(timeout);if(typeof window.ASOTGLocalSimulation?.create==='function')resolve(window.ASOTGLocalSimulation);else fail();};
+  script.onerror=fail;timeout=setTimeout(fail,20000);document.head.append(script);
+ }).catch(e=>{studioSimLoader=null;throw e;});return studioSimLoader;
+}
+function studioInitSimulation(engine,preview){
+ if(!preview)return engine.init();
+ // The local editor preview is cross-origin. The real site uses the untouched engine.
+ // The existing engine creates its image requests synchronously at init() entry.
+ const NativeImage=window.Image;
+ try{window.Image=function(...args){const im=new NativeImage(...args);im.crossOrigin='anonymous';return im;};return engine.init();}
+ finally{window.Image=NativeImage;}
+}
+function studioStartSimulation(b,el,generation,preview){
+ const canvas=el.querySelector('[data-sim-canvas]'),status=el.querySelector('[data-sim-status]'),buttons=el.querySelectorAll('[data-sim-choice]');
+ let annotated=b.simAnnotated===true,engine=null,busy=false,hasFrame=false;
+ const active=()=>generation===seq&&el.isConnected;
+ function show(){
+  if(!active()||!hasFrame)return;
+  const source=annotated?engine.annotatedCanvas():last.canvas;if(!source)return;
+  if(canvas.width!==source.width)canvas.width=source.width;if(canvas.height!==source.height)canvas.height=source.height;
+  const ctx=canvas.getContext('2d');ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(source,0,0);canvas.hidden=false;
+ }
+ let last=null;
+ async function refresh(){
+  if(busy||!active())return;busy=true;
+  try{
+   if(!engine){const api=await studioSimulationEngine(preview);if(!active())return;const next=api.create('otg');await studioInitSimulation(next,preview);if(!active())return;engine=next;}
+   last=engine.render(new Date());if(!last?.canvas)throw Error('Quadro simulado não disponível.');hasFrame=true;show();
+   status.textContent='SIMULAÇÃO · '+hh(last.utc||new Date())+' · não é imagem de câmera';
+  }catch(e){if(active()){status.textContent=hasFrame?'SIMULAÇÃO · atualização indisponível, último quadro mantido.':preview?'SIMULAÇÃO · prévia do motor indisponível. Confira após publicar.':'SIMULAÇÃO · motor ou recursos públicos indisponíveis. Nova tentativa automática.';}}
+  finally{busy=false;}
+ }
+ function select(value){annotated=value;buttons.forEach(btn=>{const on=(btn.dataset.simChoice==='annotated')===annotated;btn.classList.toggle('active',on);btn.setAttribute('aria-pressed',String(on));});try{show();}catch(e){status.textContent='SIMULAÇÃO · não foi possível exibir a anotação.';}}
+ buttons.forEach(btn=>btn.onclick=()=>select(btn.dataset.simChoice==='annotated'));select(annotated);refresh();
+ if(!preview)studioSimTimers.push(setInterval(refresh,clamp(b.simRefreshSeconds,5,3600,60)*1000));
+}
+function studioPageBackground(root,p,resolve){
+ const url=safe(resolve(p.backgroundImage));root.classList.remove('studio-page-bg');
+ if(!url||!(/^(https?:\/\/|blob:|\/[^/])/i.test(url)))return;
+ if(!document.getElementById('studio-page-bg-style')){const style=document.createElement('style');style.id='studio-page-bg-style';style.textContent='.studio-page-bg{position:relative;isolation:isolate;min-height:100vh}.studio-page-bg>.studio-bg-layer{pointer-events:none;z-index:-1;background-repeat:no-repeat}';document.head.append(style);}
+ root.classList.add('studio-page-bg');const layer=document.createElement('div');layer.className='studio-bg-layer';layer.setAttribute('aria-hidden','true');
+ const fixed=p.backgroundAttachment!=='scroll', fit=['cover','contain','width','original','scale'].includes(p.backgroundFit)?p.backgroundFit:'cover';
+ const positions=['left top','center top','right top','left center','center center','right center','left bottom','center bottom','right bottom'];
+ const position=positions.includes(p.backgroundPosition)?p.backgroundPosition:'center top';
+ Object.assign(layer.style,{position:fixed?'fixed':'absolute',inset:'0',opacity:String(clamp(p.backgroundOpacity,0,100,35)/100),backgroundPosition:position,backgroundSize:fit==='width'?'100% auto':fit==='original'?'auto':fit==='scale'?'auto':fit});
+ layer.style.backgroundImage='url('+JSON.stringify(url)+')';root.prepend(layer);
+ // Scrolling cover/contain is based on the viewport, not the full document height.
+ let iw=0,ih=0,dead=false;const probe=new Image();
+ function size(){if(dead||!iw||!ih)return;const w=document.documentElement.clientWidth,h=window.innerHeight;let factor=1;
+  if(fit==='cover')factor=Math.max(w/iw,h/ih);else if(fit==='contain')factor=Math.min(w/iw,h/ih);else if(fit==='width')factor=w/iw;else if(fit==='scale')factor=clamp(p.backgroundScale,10,300,100)/100;
+  if(!fixed||fit==='scale')layer.style.backgroundSize=Math.round(iw*factor)+'px '+Math.round(ih*factor)+'px';
+  if(!fixed&&p.backgroundExtend===true)root.style.minHeight=Math.max(h,Math.ceil(ih*factor))+'px';
+ }
+ const oldMin=root.style.minHeight;
+ probe.onload=()=>{iw=probe.naturalWidth;ih=probe.naturalHeight;size();};probe.src=url;window.addEventListener('resize',size);
+ studioBackgroundCleanup=()=>{dead=true;probe.onload=null;window.removeEventListener('resize',size);root.style.minHeight=oldMin;root.classList.remove('studio-page-bg');layer.remove();};
+}
 function render(cfg,page,options={}){
+ studioClearExtras();
  clearInterval(timer);allskyTimers.forEach(clearInterval);allskyTimers=[];const generation=++seq;const root=options.root||document.getElementById('app'); const p=cfg.pages[page]||cfg.pages.home; const base=options.base||'/otg/';const preview=!!options.preview;const resolve=u=>options.resolve?options.resolve(u):u?.startsWith('media/')||u?.startsWith('data/')?base+u:u;
  metricChartObservers.forEach(x=>x.disconnect());metricChartObservers=[];
  const theme={...cfg.theme,...Object.fromEntries(Object.entries(p.theme||{}).filter(([k,v])=>v!==''&&v!==null))}; const vars={bg:'bg',panel:'panel',text:'text',muted:'muted',accent:'accent',line:'line',font:'font',size:'size',radius:'radius',max:'max'};for(const [k,v] of Object.entries(vars)){if(theme[k]!==undefined)document.documentElement.style.setProperty('--'+v,theme[k]+(['size','radius','max'].includes(k)?'px':''));}
  const href=id=>base+(id==='home'?'':id+'/');const links=b=>(b.links||[]).map(l=>safe(l.url)?`<a class="link" href="${esc(safe(l.url))}" ${/^https?:/.test(l.url)?'target="_blank" rel="noopener noreferrer"':''}>${esc(l.label||'Saiba mais')}</a>`:'').join('');
  function image(b){let u=safe(resolve(b.image));return u?`<img class="media" src="${esc(u)}" alt="${esc(b.alt||b.title||'Imagem')}" style="height:${Math.max(0,+b.imageHeight||0)||'auto'}${+b.imageHeight?'px':''};width:${Math.min(100,Math.max(20,+b.imageWidth||100))}%;object-fit:${b.fit==='contain'?'contain':'cover'};align-self:${b.imageAlign==='center'?'center':b.imageAlign==='right'?'flex-end':'flex-start'}" loading="lazy" ${b.type==='photo'?'data-lightbox="1"':''}>`:b.imageSlot?placeholder(b.placeholder):'';}
  function card(b){if(b.hidden)return '';let style=`--span: ${cardSpan(b)};--tablet-span: ${tabletSpan(b)};`+(['background','color','textAlign','fontFamily','fontSize','minHeight'].map(k=>b[k]?`${({background:'background',color:'--card-color',textAlign:'text-align',fontFamily:'font-family',fontSize:'font-size',minHeight:'min-height'})[k]}:${String(b[k]).replace(/[;{}]/g,'')}${['fontSize','minHeight'].includes(k)?'px':''};`:'').join(''));let content='';let title=b.title?`<${b.type==='section'?'h2':'h3'} style="${b.titleSize?'font-size:'+Number(b.titleSize)+'px':''}">${esc(b.title)}</${b.type==='section'?'h2':'h3'}>`:'';
- if(b.type==='metric')content=`${title}<div class="metric-value" data-value>Indisponível</div><div class="metric-meta" data-meta>Aguardando dados</div><div data-chart></div>`;
+ if(b.type==='simallsky')content=`${title}${b.text?`<p>${esc(b.text)}</p>`:''}<div class="allsky-controls"><button type="button" data-sim-choice="raw">Imagem original</button><button type="button" data-sim-choice="annotated">Imagem anotada</button></div><canvas data-sim-canvas hidden aria-label="AllSky simulada" style="width:100%;height:auto;max-height:${clamp(b.simHeight,100,2500,820)}px;object-fit:contain;align-self:center;border-radius:10px;background:var(--bg)"></canvas><div class="metric-meta" data-sim-status aria-live="polite">SIMULAÇÃO · carregando motor público</div>`;
+ else if(b.type==='metric')content=`${title}<div class="metric-value" data-value>Indisponível</div><div class="metric-meta" data-meta>Aguardando dados</div><div data-chart></div>`;
  else if(b.type==='allsky')content=`${title}<p>${esc(b.text)}</p>${b.allskyMode==='image'?`<div class="allsky-controls"><button type="button" data-allsky-choice="raw">Imagem original</button><button type="button" data-allsky-choice="annotated">Imagem anotada</button></div><img class="allsky-image" data-allsky-image hidden alt="AllSky do OTG" style="max-height:${Math.max(100,+b.height||820)}px"><div class="metric-meta" data-allsky-status aria-live="polite">Carregando imagem</div>`:preview?placeholder('AllSky incorporada na publicação'):`<iframe class="frame" title="AllSky OTG" src="${esc(safe(b.url)||'/allsky_otg.html')}" height="${Math.max(300,+b.height||780)}" loading="lazy" allow="fullscreen" allowfullscreen></iframe>`}<div class="links"><a class="link" href="${esc(safe(b.url)||'/allsky_otg.html')}" target="_blank" rel="noopener">Abrir AllSky em tela inteira</a></div>`;
  else if(b.type==='satellite')content=`${title}<div data-satellite>${placeholder('Aguardando animação GOES-19')}</div><div class="metric-meta" data-meta>NOAA ABI canal 13</div><p>${esc(!b.url&&cfg.dashboard.satelliteMarkerColor&&cfg.dashboard.satelliteMarkerColor.toLowerCase()!=='#ff2929'?String(b.text||'').replace('Ponto vermelho: OTG.','Marcador: OTG.'):b.text)}</p><div class="links">${links(b)}</div>`;
  else if(b.type==='ephemeris'||b.type==='metar')content=`${title}<div data-readings>${placeholder('Aguardando dados')}</div><div class="metric-meta" data-meta></div><div class="links">${links(b)}</div>`;
@@ -46,6 +118,8 @@ function render(cfg,page,options={}){
  else{let im=image(b);content=`${b.tag?`<div class="tag">${esc(b.tag)}</div>`:''}${b.imagePosition==='top'?im:''}${title}${b.imagePosition!=='top'&&b.imagePosition!=='bottom'?im:''}${b.text?`<p>${esc(b.text)}</p>`:''}${b.imagePosition==='bottom'?im:''}${b.caption?`<div class="caption">${esc(b.caption)}</div>`:''}${links(b)?`<div class="links">${links(b)}</div>`:''}`;}
  return `<article class="block ${b.type==='section'?'section':''}" data-id="${esc(b.id)}" data-category="${esc(b.category||'')}" style="${esc(style)}">${content}</article>`;}
  root.innerHTML=`<header class="top"><div class="shell"><a class="brand" href="${href('home')}">${safe(resolve(cfg.brandImage))?`<img class="mark custom-mark" src="${esc(safe(resolve(cfg.brandImage)))}" alt="" style="width:${clamp(cfg.brandSize,16,200,42)}px;height:${clamp(cfg.brandSize,16,200,42)}px">`:logo.replace('class="mark"','class="mark" style="width:'+clamp(cfg.brandSize,16,200,42)+'px;height:'+clamp(cfg.brandSize,16,200,42)+'px"')}<span>${esc(cfg.brand)}<small>${esc(cfg.brandSub)}</small></span></a><nav aria-label="Navegação">${Object.entries(cfg.pages).filter(([id,x])=>!x.hideNav).map(([id,x])=>`<a href="${href(id)}" class="${id===page?'active':''}" ${id===page?'aria-current="page"':''}>${esc(x.nav)}</a>`).join('')}</nav></div></header><main class="shell"><div class="heading"><div class="eyebrow">${esc(p.kicker||cfg.brandSub)}</div><h1>${esc(p.title)}</h1><p>${esc(p.intro)}</p></div>${page==='galeria'?`<div class="gallery-filter"><button class="active" data-filter="">Todas</button>${(cfg.categories||[]).map(c=>`<button data-filter="${esc(c)}">${esc(c)}</button>`).join('')}</div>`:''}${page==='dashboard'?`<div class="dashbar"><span id="dashStatus">${preview?'Prévia de layout. Dados externos não consultados.':'Carregando fontes públicas. Horário de Brasília.'}</span><button class="refresh" id="refreshWeather" ${preview?'disabled':''}>Atualizar dados</button></div>`:''}<div class="grid">${p.blocks.map(card).join('')}</div></main><footer class="footer"><div class="shell"><span>${esc(cfg.footer)}</span><span><a href="https://monolipo.github.io/">AstroTed</a> - <a href="${href('home')}">OTG</a></span></div></footer><dialog id="lightbox"><button>Fechar</button><img alt="Imagem ampliada"><div class="caption"></div></dialog>`;
+ studioPageBackground(root,p,resolve);
+ for(const b of p.blocks)if(b.type==='simallsky'&&!b.hidden){const el=[...root.querySelectorAll('[data-id]')].find(x=>x.dataset.id===b.id);if(el)studioStartSimulation(b,el,generation,preview);}
  root.querySelectorAll('img.media').forEach(im=>{im.addEventListener('error',()=>{im.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',textContent:'Imagem indisponível'}))},{once:true});if(im.dataset.lightbox){im.tabIndex=0;const open=()=>{let d=root.querySelector('dialog');d.querySelector('img').src=im.src;d.querySelector('.caption').textContent=im.alt;d.showModal()};im.onclick=open;im.onkeydown=e=>{if(e.key==='Enter')open()};}});root.querySelector('dialog button').onclick=()=>root.querySelector('dialog').close();root.querySelectorAll('[data-filter]').forEach(btn=>btn.onclick=()=>{root.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===btn));root.querySelectorAll('[data-category]').forEach(x=>x.hidden=!!btn.dataset.filter&&x.dataset.category!==btn.dataset.filter)});
  for(const b of p.blocks)if(b.type==='allsky'&&b.allskyMode==='image'&&!b.hidden){const el=[...root.querySelectorAll('[data-id]')].find(x=>x.dataset.id===b.id);if(el)startAllsky(b,el,generation,preview);}
  if(preview){root.querySelectorAll('a').forEach(a=>a.onclick=e=>e.preventDefault());if(page==='dashboard')previewMetricCharts(cfg,p,root);return;}

@@ -45,8 +45,8 @@
     "home": {
       "nav": "Início",
       "title": "Observatório Três Garças",
-      "intro": "Observatório particular dedicado à astrofísica observacional, à instrumentação e ao registro do céu.",
-      "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
+      "intro": "Observatório  dedicado à astrofísica observacional, à instrumentação e astrofotografia.",
+      "kicker": "OTG - ASTROFÍSICA OBSERVACIONAL",
       "theme": {
         "font": ""
       },
@@ -66,7 +66,7 @@
           "title": "O Observatório",
           "text": "Infraestrutura de observação do OTG, com cúpula giratória e telescópio instalado em pilar de concreto.",
           "span": 6,
-          "image": "",
+          "image": "media/0qb8da8-IMG_8306.JPG",
           "imageSlot": true,
           "fit": "cover",
           "imageHeight": 200,
@@ -106,7 +106,8 @@
           ]
         }
       ],
-      "hideNav": false
+      "hideNav": false,
+      "backgroundImage": "media/nfuh1iu-Ted_telhado_OTG.jpg"
     },
     "equipamentos": {
       "nav": "Equipamentos",
@@ -248,20 +249,37 @@
           "imageSlot": true,
           "imageHeight": 200
         }
-      ]
+      ],
+      "backgroundImage": "media/bi48elc-Sol_TedBear_Almeida.jpg"
     },
     "galeria": {
       "nav": "Galeria",
       "title": "Galeria de imagens",
-      "intro": "Registros astronômicos do OTG organizados por tipo de objeto e acervo histórico.",
+      "intro": "Astrofotografias do OTG organizadas por tipo de objeto e acervo histórico.",
       "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
       "theme": {},
       "blocks": [
         {
+          "id": "1d411662c37e",
+          "type": "photo",
+          "title": "Composições",
+          "text": "Landscape a partir do Observatório do Pico dos Dias em um julho qualquer.",
+          "span": 4,
+          "category": "Composições",
+          "tag": "Composições",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 0,
+          "fit": "contain",
+          "span16": 16,
+          "image": "media/x8xy9ih-OPD_panorama_PE_e_Zeiss_Ted_menor.jpg",
+          "imageAlign": "center"
+        },
+        {
           "id": "3a5e7b65e5b9",
           "type": "photo",
           "title": "Nebulosas",
-          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "text": "",
           "span": 4,
           "category": "Nebulosas",
           "tag": "Nebulosas",
@@ -274,7 +292,7 @@
           "id": "a70163169d76",
           "type": "photo",
           "title": "Galáxias",
-          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "text": "",
           "span": 4,
           "category": "Galáxias",
           "tag": "Galáxias",
@@ -287,7 +305,7 @@
           "id": "9a2ea8d9905a",
           "type": "photo",
           "title": "Aglomerados estelares",
-          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "text": "",
           "span": 4,
           "category": "Aglomerados",
           "tag": "Aglomerados",
@@ -300,7 +318,7 @@
           "id": "5f1a5dd735dd",
           "type": "photo",
           "title": "Planetas",
-          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "text": "",
           "span": 4,
           "category": "Planetas",
           "tag": "Planetas",
@@ -313,7 +331,7 @@
           "id": "9b96875cb841",
           "type": "photo",
           "title": "Sol",
-          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "text": "",
           "span": 4,
           "category": "Sol",
           "tag": "Sol",
@@ -323,23 +341,10 @@
           "fit": "contain"
         },
         {
-          "id": "1d411662c37e",
-          "type": "photo",
-          "title": "Composições",
-          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
-          "span": 4,
-          "category": "Composições",
-          "tag": "Composições",
-          "imageSlot": true,
-          "placeholder": "Imagem a inserir",
-          "imageHeight": 225,
-          "fit": "contain"
-        },
-        {
           "id": "ac4bcb344e0b",
           "type": "photo",
           "title": "Acervo histórico",
-          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "text": "",
           "span": 4,
           "category": "Acervo histórico",
           "tag": "Acervo histórico",
@@ -387,7 +392,11 @@
           "tag": "11/12/2026",
           "imageSlot": true,
           "placeholder": "Fotografia da visita",
-          "imageHeight": 240
+          "imageHeight": 0,
+          "span16": 16,
+          "image": "media/25l0oab-UFU_visita_tecnica_OTG.jpeg",
+          "fit": "contain",
+          "imageAlign": "center"
         }
       ]
     },
@@ -407,7 +416,17 @@
           "url": "/allsky_otg.html",
           "height": 820,
           "span16": 8,
-          "allskyMode": "image"
+          "allskyMode": "image",
+          "hidden": true
+        },
+        {
+          "id": "30c24a83-4b52-45d9-b6ab-122d93e61c2a",
+          "type": "simallsky",
+          "title": "AllSky Simulada",
+          "text": "",
+          "span16": 8,
+          "imageSlot": false,
+          "category": ""
         },
         {
           "id": "e8a1b21f5599",
@@ -651,7 +670,9 @@
             }
           ]
         }
-      ]
+      ],
+      "backgroundImage": "media/i75nyj7-landscape_via_lactea_Panorama1.jpg",
+      "backgroundAttachment": "scroll"
     },
     "equipe": {
       "nav": "Equipe",
@@ -671,7 +692,7 @@
           "id": "74a1c0f041f0",
           "type": "card",
           "title": "Dr. Ted Leandro de Almeida",
-          "text": "Fundador e diretor do Observatório Três Garças. Doutor em Física, atua em astrofísica observacional, exoplanetas, microlentes gravitacionais, fotometria e desenvolvimento de instrumentação e software astronômico.",
+          "text": "Fundador e responsável do Observatório Três Garças. Doutor em Física/Astrofísica, atua em astrofísica observacional, exoplanetas, microlentes gravitacionais, fotometria e desenvolvimento de instrumentação e software astronômico.",
           "span": 6,
           "tag": "Diretor e fundador",
           "imageSlot": true,
@@ -707,7 +728,11 @@
           "text": "",
           "span": 12
         }
-      ]
+      ],
+      "backgroundImage": "media/y5viaxa-Ted_Espelhlo_OPD_Anti_Centro_menor.jpg",
+      "backgroundFit": "cover",
+      "backgroundAttachment": "scroll",
+      "backgroundExtend": true
     },
     "contato": {
       "nav": "Contato",

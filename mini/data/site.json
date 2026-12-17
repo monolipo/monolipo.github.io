@@ -42,7 +42,7 @@
     "home": {
       "nav": "Início",
       "title": "Miniobservatório Astronômico",
-      "intro": "Um espaço dedicado à observação do céu, à pesquisa em astrofísica, à formação de estudantes e à divulgação científica.",
+      "intro": "Um espaço dedicado à observação do céu, à pesquisa em astrofísica observacional, à formação de estudantes e à divulgação científica.",
       "kicker": "MINI - INPE",
       "theme": {
         "font": ""
@@ -52,7 +52,7 @@
           "id": "bf7eea4a63e3",
           "type": "card",
           "title": "O Miniobservatório",
-          "text": "Inaugurado em 30 de outubro de 2003, o Miniobservatório integra a Divisão de Astrofísica do INPE. Sua implantação esteve ligada ao projeto Telescópios na Escola. A infraestrutura atende atividades de pesquisa, formação em técnicas observacionais e divulgação científica.",
+          "text": "Inaugurado em 30 de outubro de 2003, o Miniobservatório integra a Divisão de Astrofísica do INPE. Sua implantação esteve ligada ao projeto Telescópios na Escola. A infraestrutura atende atividades de pesquisa, formação em técnicas observacionais e divulgação científica.\n\nO Mini (como chamamos carinhosamente) conta com instrumentação para observações de fotometria e também de espectroscopia.",
           "span": 6,
           "tag": "Desde 2003",
           "links": [
@@ -726,7 +726,7 @@
         {
           "id": "12e81934639e",
           "type": "section",
-          "title": "Direção",
+          "title": "Responsáveis",
           "text": "",
           "span": 12
         },
@@ -736,12 +736,12 @@
           "title": "Dr. André de Castro Milone",
           "text": "Pesquisador da Divisão de Astrofísica do INPE, doutor pela USP, com atuação em astrofísica estelar, espectroscopia e populações estelares. Fundador do Miniobservatório e responsável pelo projeto CNPq de aquisição dos novos equipamentos.",
           "span": 6,
-          "tag": "Direção · Fundador",
+          "tag": "",
           "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/linhas-de-pesquisa/astrofisica-otica-e-no-infravermelho-oir/repositorio-de-imagens/874.jpg",
           "imageSlot": true,
-          "imageHeight": 190,
+          "imageHeight": 0,
           "imageWidth": 34,
-          "fit": "cover",
+          "fit": "contain",
           "caption": "Foto: portal do INPE.",
           "links": [
             {
@@ -761,11 +761,11 @@
           "title": "Dr. Ted Leandro de Almeida",
           "text": "Pesquisador e docente do INPE, doutor em Física pela UFRN. Atua em exoplanetas, microlentes gravitacionais, técnicas observacionais e instrumentação astronômica.",
           "span": 6,
-          "tag": "Direção",
+          "tag": "",
           "imageSlot": true,
-          "imageHeight": 190,
+          "imageHeight": 0,
           "imageWidth": 34,
-          "fit": "cover",
+          "fit": "contain",
           "links": [
             {
               "label": "Currículo Lattes",
@@ -787,6 +787,28 @@
           "title": "Bolsistas",
           "text": "",
           "span": 12
+        },
+        {
+          "id": "184da954-73c1-4fdb-80e9-72b4e0526d57",
+          "type": "card",
+          "title": "Dr. Adriany Rodrigues Barbosa",
+          "text": "Doutora e mestre em Geofísica Espacial pelo INPE. Atualmente, é bolsista DTI-B do CNPq na Divisão de Astrofísica do INPE, atuando na modernização da infraestrutura e da instrumentação do Miniobservatório Astronômico",
+          "span": 6,
+          "tag": "",
+          "imageSlot": false,
+          "imageHeight": 0,
+          "imageWidth": 34,
+          "fit": "contain",
+          "links": [
+            {
+              "label": "Currículo Lattes",
+              "url": "https://busca-cv-lattes.cnpq.br/curriculo/8213706202372782"
+            }
+          ],
+          "image": "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/8213706202372782",
+          "hidden": false,
+          "imagePosition": "",
+          "imageAlign": "center"
         },
         {
           "id": "204fef186835",

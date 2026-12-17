@@ -117,7 +117,8 @@
           ]
         }
       ],
-      "hideNav": false
+      "hideNav": false,
+      "backgroundImage": "media/vuu364s-WhatsApp_Image_2026-12-17_at_01.30.32.jpeg"
     },
     "equipamentos": {
       "nav": "Equipamentos",
@@ -489,8 +490,17 @@
           "span": 12,
           "url": "/allsky_mini.html",
           "height": 820,
-          "span16": 8,
+          "span16": 5,
           "allskyMode": "image"
+        },
+        {
+          "id": "a8f07322-5df1-47e1-8c96-dc96c8897ccd",
+          "type": "simallsky",
+          "title": "AllSky Simulada",
+          "text": "Imagem e controles da página AllSky simulada.",
+          "span16": 5,
+          "imageSlot": false,
+          "category": ""
         },
         {
           "id": "e8a1b21f5599",
@@ -508,7 +518,7 @@
               "url": "https://www.cptec.inpe.br/dsat/"
             }
           ],
-          "span16": 8
+          "span16": 5
         },
         {
           "id": "670d77933e04",
@@ -700,7 +710,8 @@
             }
           ]
         }
-      ]
+      ],
+      "backgroundImage": "media/8ahztrg-WhatsApp_Image_2026-12-17_at_01.30.32__1_.jpeg"
     },
     "equipe": {
       "nav": "Equipe",

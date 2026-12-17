@@ -13,7 +13,7 @@
     "font": "system-ui, sans-serif",
     "size": 16,
     "radius": 16,
-    "max": 1320
+    "max": 1920
   },
   "categories": [
     "Nebulosas",
@@ -840,5 +840,5 @@
     }
   },
   "brandImage": "media/b0h8856-logo_mini_colorida_alpha.png",
-  "brandSize": 56
+  "brandSize": 80
 }

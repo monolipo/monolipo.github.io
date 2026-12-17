@@ -124,7 +124,7 @@
       "nav": "Equipamentos",
       "title": "Instrumentação",
       "intro": "O conjunto óptico e os instrumentos utilizados nas atividades de observação e formação.",
-      "kicker": "MINI · INPE",
+      "kicker": "MINI - INPE",
       "theme": {},
       "blocks": [
         {
@@ -268,7 +268,7 @@
       "nav": "Galeria",
       "title": "Galeria de imagens",
       "intro": "Registros do céu organizados por objeto e técnica. Os espaços iniciais aguardam imagens e metadados das observações atuais.",
-      "kicker": "MINI · INPE",
+      "kicker": "MINI - INPE",
       "theme": {},
       "blocks": [
         {
@@ -407,7 +407,7 @@
       "nav": "Eventos",
       "title": "Eventos e atividades",
       "intro": "Observação, ensino e aproximação entre a comunidade e a astronomia.",
-      "kicker": "MINI · INPE",
+      "kicker": "MINI - INPE",
       "theme": {},
       "blocks": [
         {
@@ -482,7 +482,7 @@
       "nav": "Dashboard",
       "title": "Condições de observação",
       "intro": "AllSky do Miniobservatório, observações do aeroporto de São José dos Campos e estimativas meteorológicas para a região.",
-      "kicker": "MINI · INPE",
+      "kicker": "MINI - INPE",
       "theme": {},
       "blocks": [
         {
@@ -493,7 +493,7 @@
           "span": 12,
           "url": "/allsky_mini.html",
           "height": 820,
-          "span16": 5,
+          "span16": 8,
           "allskyMode": "image"
         },
         {
@@ -501,7 +501,7 @@
           "type": "simallsky",
           "title": "AllSky Simulada",
           "text": "Imagem e controles da página AllSky simulada.",
-          "span16": 5,
+          "span16": 8,
           "imageSlot": false,
           "category": ""
         },
@@ -521,7 +521,7 @@
               "url": "https://www.cptec.inpe.br/dsat/"
             }
           ],
-          "span16": 5
+          "span16": 16
         },
         {
           "id": "670d77933e04",
@@ -720,7 +720,7 @@
       "nav": "Equipe",
       "title": "Equipe",
       "intro": "Direção científica e colaboradores do Miniobservatório.",
-      "kicker": "MINI · INPE",
+      "kicker": "MINI - INPE",
       "theme": {},
       "blocks": [
         {
@@ -801,7 +801,7 @@
       "nav": "Contato",
       "title": "Contato",
       "intro": "Para informações sobre atividades científicas, ensino e divulgação, entre em contato com a direção.",
-      "kicker": "MINI · INPE",
+      "kicker": "MINI - INPE",
       "theme": {},
       "blocks": [
         {

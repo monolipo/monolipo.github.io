@@ -1,0 +1,751 @@
+{
+  "schema": 1,
+  "brand": "Observatório Três Garças",
+  "brandSub": "ASTROFÍSICA OBSERVACIONAL",
+  "footer": "© 2026 Dr. Ted Leandro de Almeida. Todos os direitos reservados ao conteúdo autoral.",
+  "theme": {
+    "bg": "#071321",
+    "panel": "#102437",
+    "text": "#f0f5f9",
+    "muted": "#a9becd",
+    "accent": "#73d8d3",
+    "line": "#294459",
+    "font": "system-ui, sans-serif",
+    "size": 16,
+    "radius": 16,
+    "max": 1920
+  },
+  "categories": [
+    "Nebulosas",
+    "Galáxias",
+    "Aglomerados",
+    "Planetas",
+    "Sol",
+    "Composições",
+    "Acervo histórico"
+  ],
+  "dashboard": {
+    "latitude": -22.5505,
+    "longitude": -44.6333,
+    "historyHours": 12,
+    "refreshSeconds": 300,
+    "preferMetar": true,
+    "liveBase": "https://raw.githubusercontent.com/monolipo/monolipo.github.io/otg-live",
+    "satelliteBorders": true,
+    "satelliteDiameterKm": 0,
+    "satelliteLabelText": "OTG",
+    "satelliteLabelColor": "#5789ff",
+    "satelliteLabelSize": 12,
+    "satelliteMinutes": 120,
+    "satelliteFrameMs": 200,
+    "elevation": 510,
+    "stationCode": "A609"
+  },
+  "pages": {
+    "home": {
+      "nav": "Início",
+      "title": "Observatório Três Garças",
+      "intro": "Observatório particular dedicado à astrofísica observacional, à instrumentação e ao registro do céu.",
+      "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
+      "theme": {
+        "font": ""
+      },
+      "blocks": [
+        {
+          "id": "bf7eea4a63e3",
+          "type": "card",
+          "title": "O Observatório Três Garças",
+          "text": "O Observatório Três Garças (OTG) é uma iniciativa independente dedicada à observação astronômica, à fotometria, à astrofotografia e ao desenvolvimento de instrumentação e software. Sua infraestrutura de pequeno porte permite realizar observações científicas e atividades de divulgação e intercâmbio acadêmico.",
+          "span": 6,
+          "tag": "Observatório particular",
+          "links": []
+        },
+        {
+          "id": "cb251d0e4ed8",
+          "type": "card",
+          "title": "O Observatório",
+          "text": "Infraestrutura de observação do OTG, com cúpula giratória e telescópio instalado em pilar de concreto.",
+          "span": 6,
+          "image": "",
+          "imageSlot": true,
+          "fit": "cover",
+          "imageHeight": 200,
+          "caption": "",
+          "links": [],
+          "placeholder": "Fotografia do observatório"
+        },
+        {
+          "id": "3f1a7264f1bd",
+          "type": "card",
+          "title": "Localização",
+          "text": "Região de Engenheiro Passos, município de Resende, RJ, Brasil.\nLatitude: 22,5505° S\nLongitude: 44,6333° W\nAltitude: 510 m.",
+          "span": 6,
+          "tag": "Vale do Paraíba",
+          "links": []
+        },
+        {
+          "id": "fe6b4fca1ef1",
+          "type": "card",
+          "title": "Observe o céu",
+          "text": "Acompanhe a câmera AllSky e as condições meteorológicas da região. Consulte a instrumentação e a galeria de registros astronômicos.",
+          "span": 6,
+          "tag": "Monitoramento",
+          "links": [
+            {
+              "label": "Dashboard",
+              "url": "/otg/dashboard/"
+            },
+            {
+              "label": "Equipamentos",
+              "url": "/otg/equipamentos/"
+            },
+            {
+              "label": "Galeria",
+              "url": "/otg/galeria/"
+            }
+          ]
+        }
+      ],
+      "hideNav": false
+    },
+    "equipamentos": {
+      "nav": "Equipamentos",
+      "title": "Instrumentação",
+      "intro": "Instrumentação óptica, sistemas de aquisição, guiagem e infraestrutura do Observatório Três Garças.",
+      "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "3983cc9c9efb",
+          "type": "section",
+          "title": "Equipamentos atuais",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "e1b92dd33494",
+          "type": "card",
+          "title": "Celestron 5SE",
+          "text": "Telescópio Schmidt-Cassegrain de 127 mm de abertura e 1250 mm de distância focal nominal (f/10).",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "d8faffb2dd2c",
+          "type": "card",
+          "title": "Montagem EQ5 / OnStep",
+          "text": "Montagem equatorial motorizada com motores de passo nos dois eixos e sistema GoTo OnStep.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "0f411a4057cd",
+          "type": "card",
+          "title": "ZWO ASI585MC Pro",
+          "text": "Câmera científica CMOS colorida refrigerada, sensor de 3840 × 2160 pixels de 2,9 µm. Escala nominal de 0,479″/pixel a 1250 mm.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "c92434b98635",
+          "type": "card",
+          "title": "Sistema de guiagem",
+          "text": "Buscadora de aproximadamente 50 mm de abertura e 180 mm de distância focal, com câmera ZWO ASI120MM Mini. Dimensões da buscadora a confirmar.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "a58627e922d9",
+          "type": "card",
+          "title": "Cúpula e pilar",
+          "text": "Cúpula giratória com trapeira de abertura unilateral. O telescópio é instalado em pilar de concreto.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "644b0e66d80f",
+          "type": "card",
+          "title": "Valkíria 1",
+          "text": "Telescópio de 150 mm de abertura construído em impressão 3D.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "86818543ba83",
+          "type": "card",
+          "title": "Câmera AllSky",
+          "text": "ZWO ASI678MC com lente de grande campo para acompanhamento do céu.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "45166daa117a",
+          "type": "card",
+          "title": "CSOTG",
+          "text": "Software de controle, aquisição e planejamento observacional, executado localmente.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "6eacaa6ae00d",
+          "type": "card",
+          "title": "AUTOGUIDER_OTG",
+          "text": "Software de guiagem astronômica utilizado com a montagem equatorial.",
+          "span": 4,
+          "tag": "Instrumentação atual",
+          "imageSlot": true,
+          "placeholder": "Fotografia do equipamento",
+          "imageHeight": 200
+        },
+        {
+          "id": "f6781bfa5286",
+          "type": "section",
+          "title": "Equipamentos anteriores e em reserva",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "02e1e89120c6",
+          "type": "card",
+          "title": "Montagem azimutal Celestron 5SE",
+          "text": "Montagem original do conjunto 5SE, atualmente fora da configuração principal.",
+          "span": 4,
+          "tag": "Em reserva",
+          "imageSlot": true,
+          "imageHeight": 200
+        },
+        {
+          "id": "fcf01b7743c5",
+          "type": "card",
+          "title": "Canon EOS Rebel T5i",
+          "text": "Câmera DSLR utilizada anteriormente em astrofotografia, mantida no acervo instrumental.",
+          "span": 4,
+          "tag": "Em reserva",
+          "imageSlot": true,
+          "imageHeight": 200
+        }
+      ]
+    },
+    "galeria": {
+      "nav": "Galeria",
+      "title": "Galeria de imagens",
+      "intro": "Registros astronômicos do OTG organizados por tipo de objeto e acervo histórico.",
+      "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "3a5e7b65e5b9",
+          "type": "photo",
+          "title": "Nebulosas",
+          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "span": 4,
+          "category": "Nebulosas",
+          "tag": "Nebulosas",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225,
+          "fit": "contain"
+        },
+        {
+          "id": "a70163169d76",
+          "type": "photo",
+          "title": "Galáxias",
+          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "span": 4,
+          "category": "Galáxias",
+          "tag": "Galáxias",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225,
+          "fit": "contain"
+        },
+        {
+          "id": "9a2ea8d9905a",
+          "type": "photo",
+          "title": "Aglomerados estelares",
+          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "span": 4,
+          "category": "Aglomerados",
+          "tag": "Aglomerados",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225,
+          "fit": "contain"
+        },
+        {
+          "id": "5f1a5dd735dd",
+          "type": "photo",
+          "title": "Planetas",
+          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "span": 4,
+          "category": "Planetas",
+          "tag": "Planetas",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225,
+          "fit": "contain"
+        },
+        {
+          "id": "9b96875cb841",
+          "type": "photo",
+          "title": "Sol",
+          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "span": 4,
+          "category": "Sol",
+          "tag": "Sol",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225,
+          "fit": "contain"
+        },
+        {
+          "id": "1d411662c37e",
+          "type": "photo",
+          "title": "Composições",
+          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "span": 4,
+          "category": "Composições",
+          "tag": "Composições",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225,
+          "fit": "contain"
+        },
+        {
+          "id": "ac4bcb344e0b",
+          "type": "photo",
+          "title": "Acervo histórico",
+          "text": "Espaço reservado para fotografia do acervo do OTG. Data, equipamento, exposição e créditos a acrescentar.",
+          "span": 4,
+          "category": "Acervo histórico",
+          "tag": "Acervo histórico",
+          "imageSlot": true,
+          "placeholder": "Imagem a inserir",
+          "imageHeight": 225,
+          "fit": "contain"
+        }
+      ]
+    },
+    "eventos": {
+      "nav": "Eventos",
+      "title": "Eventos e atividades",
+      "intro": "Atividades científicas, visitas técnicas e encontros de astronomia.",
+      "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "72d7fd2af199",
+          "type": "section",
+          "title": "Próximos eventos",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "a7f4d5898fe8",
+          "type": "card",
+          "title": "Agenda",
+          "text": "Novas atividades serão divulgadas aqui após confirmação.",
+          "span": 12
+        },
+        {
+          "id": "47073bb10cc9",
+          "type": "section",
+          "title": "Atividades realizadas",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "b919bde2855f",
+          "type": "card",
+          "title": "Visita técnica da Universidade Federal de Uberlândia",
+          "text": "Visita técnica da turma de astronomia da Universidade Federal de Uberlândia ao Observatório Três Garças, realizada em 11 de dezembro de 2026.",
+          "span": 6,
+          "tag": "11/12/2026",
+          "imageSlot": true,
+          "placeholder": "Fotografia da visita",
+          "imageHeight": 240
+        }
+      ]
+    },
+    "dashboard": {
+      "nav": "Dashboard",
+      "title": "Condições de observação",
+      "intro": "AllSky do OTG, observações meteorológicas de estações regionais e estimativas de modelos para a posição do observatório.",
+      "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "a83d2a12493c",
+          "type": "allsky",
+          "title": "AllSky · Observatório Três Garças",
+          "text": "Imagem e controles da AllSky do OTG.",
+          "span": 12,
+          "url": "/allsky_otg.html",
+          "height": 820,
+          "span16": 8,
+          "allskyMode": "image"
+        },
+        {
+          "id": "e8a1b21f5599",
+          "type": "satellite",
+          "title": "GOES-19 · infravermelho",
+          "text": "Animação regional do canal 13. Marcador: OTG. Dados NOAA.",
+          "span": 12,
+          "links": [
+            {
+              "label": "Dados NOAA",
+              "url": "https://www.noaa.gov/nodd/datasets"
+            }
+          ],
+          "span16": 8
+        },
+        {
+          "id": "670d77933e04",
+          "type": "section",
+          "title": "Meteorologia",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "915240859705",
+          "type": "metric",
+          "title": "Temperatura",
+          "text": "",
+          "span": 4,
+          "metric": "temperature_2m",
+          "unit": "°C",
+          "decimals": 1,
+          "chartColor": "#ff9500",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "span16": 16,
+          "chartTickCount": 13,
+          "chartWidth": 95,
+          "chartHeight": 130
+        },
+        {
+          "id": "613d4bd9f42c",
+          "type": "metric",
+          "title": "Umidade relativa",
+          "text": "",
+          "span": 4,
+          "metric": "relative_humidity_2m",
+          "unit": "%",
+          "decimals": 0,
+          "chartColor": "#69b9ff",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "31eb0b14a0ee",
+          "type": "metric",
+          "title": "Ponto de orvalho",
+          "text": "",
+          "span": 4,
+          "metric": "dew_point_2m",
+          "unit": "°C",
+          "decimals": 1,
+          "chartColor": "#85e6c4",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "8e304bb8beae",
+          "type": "metric",
+          "title": "Vento",
+          "text": "",
+          "span": 4,
+          "metric": "wind_speed_10m",
+          "unit": "km/h",
+          "decimals": 1,
+          "chartColor": "#73d8d3",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "057e02ba5c90",
+          "type": "metric",
+          "title": "Direção do vento",
+          "text": "",
+          "span": 4,
+          "metric": "wind_direction_10m",
+          "unit": "°",
+          "decimals": 0,
+          "chartColor": "#c2a5ff",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "e79be4f7dd20",
+          "type": "metric",
+          "title": "Rajadas",
+          "text": "",
+          "span": 4,
+          "metric": "wind_gusts_10m",
+          "unit": "km/h",
+          "decimals": 1,
+          "chartColor": "#a0b7f5",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "ec8b0039d52c",
+          "type": "metric",
+          "title": "Pressão reduzida ao nível do mar",
+          "text": "",
+          "span": 4,
+          "metric": "pressure_msl",
+          "unit": "hPa",
+          "decimals": 1,
+          "chartColor": "#a9becd",
+          "chart": true,
+          "source": "model",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "cd0f6b09606a",
+          "type": "metric",
+          "title": "Pressão atmosférica local",
+          "text": "",
+          "span": 4,
+          "metric": "surface_pressure",
+          "unit": "hPa",
+          "decimals": 1,
+          "chartColor": "#a9becd",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "7ca15c108e97",
+          "type": "metric",
+          "title": "Precipitação horária",
+          "text": "",
+          "span": 4,
+          "metric": "precipitation",
+          "unit": "mm",
+          "decimals": 1,
+          "chartColor": "#5da5f9",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "92786dbae1cd",
+          "type": "metric",
+          "title": "Irradiância solar",
+          "text": "",
+          "span": 4,
+          "metric": "shortwave_radiation",
+          "unit": "W/m²",
+          "decimals": 0,
+          "chartColor": "#f6cf71",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "9e421557883d",
+          "type": "metric",
+          "title": "Índice UV",
+          "text": "",
+          "span": 4,
+          "metric": "uv_index",
+          "unit": "",
+          "decimals": 1,
+          "chartColor": "#e3a0dc",
+          "chart": true,
+          "source": "auto",
+          "chartTickMode": "count",
+          "chartWidth": 100,
+          "chartHeight": 130
+        },
+        {
+          "id": "70460b0967f4",
+          "type": "metar",
+          "title": "Estação meteorológica regional",
+          "text": "",
+          "span": 6,
+          "links": [
+            {
+              "label": "Estações INMET",
+              "url": "https://tempo.inmet.gov.br/"
+            },
+            {
+              "label": "Catálogo de estações",
+              "url": "https://portal.inmet.gov.br/paginas/catalogoaut"
+            }
+          ],
+          "span16": 8
+        },
+        {
+          "id": "58de492c694e",
+          "type": "ephemeris",
+          "title": "Sol e Lua",
+          "text": "",
+          "span": 12,
+          "span16": 8
+        },
+        {
+          "id": "061a0e4aab2c",
+          "type": "card",
+          "title": "Sobre os dados",
+          "text": "AllSky: observação do OTG. INMET: medições horárias de estação regional selecionada, não medições no observatório. Open-Meteo: estimativas de modelos para o OTG, inclusive pressão reduzida e UV. Precipitação em mm por hora e irradiância média horária podem vir da estação. A estação não informa nuvens, raios ou visibilidade. Dados não devem ser usados como único critério de segurança operacional.",
+          "span": 12,
+          "links": [
+            {
+              "label": "Open-Meteo",
+              "url": "https://open-meteo.com/"
+            },
+            {
+              "label": "INMET",
+              "url": "https://portal.inmet.gov.br/"
+            }
+          ]
+        }
+      ]
+    },
+    "equipe": {
+      "nav": "Equipe",
+      "title": "Equipe",
+      "intro": "Equipe do Observatório Três Garças.",
+      "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "b2d98aa82231",
+          "type": "section",
+          "title": "Direção",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "74a1c0f041f0",
+          "type": "card",
+          "title": "Dr. Ted Leandro de Almeida",
+          "text": "Fundador e diretor do Observatório Três Garças. Doutor em Física, atua em astrofísica observacional, exoplanetas, microlentes gravitacionais, fotometria e desenvolvimento de instrumentação e software astronômico.",
+          "span": 6,
+          "tag": "Diretor e fundador",
+          "imageSlot": true,
+          "imageHeight": 190,
+          "imageWidth": 34,
+          "fit": "cover",
+          "links": [
+            {
+              "label": "Currículo Lattes",
+              "url": "https://lattes.cnpq.br/7278094197406927"
+            },
+            {
+              "label": "Site profissional",
+              "url": "https://monolipo.github.io/"
+            }
+          ],
+          "image": "media/22qusum-Ted_Profile.jpeg",
+          "hidden": false,
+          "imagePosition": "",
+          "imageAlign": "center"
+        },
+        {
+          "id": "660d7a9f0c8b",
+          "type": "section",
+          "title": "Colaboradores",
+          "text": "",
+          "span": 12
+        },
+        {
+          "id": "20ee07f2c915",
+          "type": "section",
+          "title": "Apoio Técnico",
+          "text": "",
+          "span": 12
+        }
+      ]
+    },
+    "contato": {
+      "nav": "Contato",
+      "title": "Contato",
+      "intro": "Entre em contato para informações sobre o observatório e suas atividades.",
+      "kicker": "OTG · ASTROFÍSICA OBSERVACIONAL",
+      "theme": {},
+      "blocks": [
+        {
+          "id": "2baf709b0c9c",
+          "type": "card",
+          "title": "Dr. Ted Leandro de Almeida",
+          "text": "observatoriotresgarcas@gmail.com",
+          "span": 6,
+          "links": [
+            {
+              "label": "Enviar e-mail",
+              "url": "mailto:observatoriotresgarcas@gmail.com"
+            }
+          ]
+        },
+        {
+          "id": "03dda4d33cba",
+          "type": "card",
+          "title": "Créditos",
+          "text": "Concepção, desenvolvimento e manutenção: Dr. Ted Leandro de Almeida. Todos os direitos reservados ao conteúdo autoral. Imagens e dados de terceiros conservam seus créditos e licenças originais.",
+          "span": 6,
+          "links": [
+            {
+              "label": "AstroTed",
+              "url": "https://monolipo.github.io/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "brandImage": "media/05po8c5-logo.png",
+  "brandSize": 56,
+  "project": "OTG"
+}

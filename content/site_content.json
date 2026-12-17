@@ -808,6 +808,11 @@
           "title": "The Role of Mergers and Interactions in Luminous and Ultra-Luminous Infrared Galaxies",
           "link": "",
           "tagline": "Spitzer/IRS analysis of LIRGs and ULIRGs."
+        },
+        {
+          "title": "Observatório Três Garças",
+          "link": "https://monolipo.github.io/otg/",
+          "tagline": "Observatório particular dedicado à astrofísica observacional, à instrumentação, à astrofotografia e ao monitoramento do céu."
         }
       ]
     },
@@ -849,6 +854,11 @@
           "title": "The Role of Mergers and Interactions in Luminous and Ultra-Luminous Infrared Galaxies",
           "link": "",
           "tagline": "Análise de espectros Spitzer/IRS de LIRGs e ULIRGs."
+        },
+        {
+          "title": "Três Garças Observatory",
+          "link": "https://monolipo.github.io/otg/",
+          "tagline": "Private observatory dedicated to observational astrophysics, instrumentation, astrophotography and sky monitoring."
         }
       ]
     },

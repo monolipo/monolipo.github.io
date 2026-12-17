@@ -285,26 +285,29 @@
           "image": "media/o9y8trk-SA95_105_SDSS_ENHANCED_COLOR.png",
           "span16": 16,
           "minHeight": "",
-          "fit": "contain"
+          "fit": "cover",
+          "imageAlign": "center"
         },
         {
           "id": "750ffc1db7d3",
           "type": "photo",
-          "title": "M71 · Aglomerado globular",
-          "category": "Aglomerados",
+          "title": "Eta Car",
+          "category": "Nebulosas",
           "tag": "Acervo histórico",
           "span": 6,
-          "text": "Acervo histórico. C11 e CCD ST7XE, 28/09/2004. 10 exposições de 10 s.",
-          "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/divisao-astrofisica/miniobservatorio-astronomico/repositorio-de-imagens/1_grande_agl.jpg",
-          "imageHeight": 245,
-          "fit": "contain",
+          "text": "Eta Ca. Astrofotografia feita com os filtros SDSS-g', SDSS-r', SDSS-i' e H-alpha.",
+          "image": "media/6vb7jlw-WhatsApp_Image_2026-12-17_at_01.30.32__1_.jpeg",
+          "imageHeight": 0,
+          "fit": "cover",
           "caption": "Crédito: André Milone e Rafael Teixeira / INPE.",
           "links": [
             {
               "label": "Ficha original",
               "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/miniobservatorio-astronomico/aglomerados-de-estrelas"
             }
-          ]
+          ],
+          "imageSlot": true,
+          "span16": 16
         },
         {
           "id": "491ef2fe68df",

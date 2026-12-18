@@ -143,7 +143,8 @@
           "tag": "Instrumentação atual",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 200,
+          "image": "media/027zs1c-Equipamentos_C11.jpeg"
         },
         {
           "id": "d33cfe64795c",
@@ -154,7 +155,8 @@
           "tag": "Instrumentação atual",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 200,
+          "image": "media/iojs5vs-Equipamentos_Montagem_Paramount.jpeg"
         },
         {
           "id": "c5cb526be228",
@@ -165,7 +167,8 @@
           "tag": "Instrumentação atual",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 200,
+          "image": "media/vfsq4mb-Equipamentos_ASI2600MM_Pro.jpeg"
         },
         {
           "id": "95938c89a512",
@@ -176,29 +179,33 @@
           "tag": "Instrumentação atual",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 200,
+          "image": "media/qus4r48-Equipamentos_roda_de_filtros.jpeg"
         },
         {
           "id": "4f335bf2f461",
           "type": "card",
           "title": "Guiagem off-axis",
-          "text": "Câmera ZWO ASI120MM Mini para guiagem e acompanhamento do campo.",
+          "text": "Câmera ZWO ASI120MM Mini para guiagem e acompanhamento do campo. Essa câmera está em um Off Axis Guider (OAG) da ZWO.",
           "span": 4,
           "tag": "Instrumentação atual",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 200,
+          "image": "media/m3fjdmu-Equipamentos_OAG.jpeg"
         },
         {
           "id": "7c00f6e05a3d",
           "type": "card",
-          "title": "SGS 2.0 e SBIG ST-7",
-          "text": "Espectrógrafo de baixa resolução com detector CCD. Configuração de rede de 150 linhas/mm utilizada em atividades espectroscópicas.",
+          "title": "OTG Suite",
+          "text": "Todo o sistema de controle e análise do Miniobservatório do INPE. O OTG Suite é um pacote de programas originados do Observatório Três Garças. \nO CSOTG Mini é o sistema de controle do telescópio, da aquisição, foco e roda de filtros.",
           "span": 4,
           "tag": "Instrumentação atual",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 0,
+          "image": "media/ox33aiu-Equipamentos_OTG_Suite.jpeg",
+          "span16": 16
         },
         {
           "id": "b931b4041bc4",
@@ -209,7 +216,8 @@
           "tag": "Instrumentação atual",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 200,
+          "image": "media/wl52srv-Equipamentos_Allsky.jpeg"
         },
         {
           "id": "bd6148e594cf",
@@ -280,13 +288,14 @@
           "category": "Nebulosas",
           "tag": "Nebulosas",
           "imageSlot": true,
-          "placeholder": "Imagem a inserir",
+          "placeholder": "",
           "imageHeight": 0,
           "image": "media/o9y8trk-SA95_105_SDSS_ENHANCED_COLOR.png",
           "span16": 16,
           "minHeight": "",
           "fit": "cover",
-          "imageAlign": "center"
+          "imageAlign": "center",
+          "caption": "Crédito: Ted Leandro de Almeida / INPE."
         },
         {
           "id": "750ffc1db7d3",
@@ -299,7 +308,7 @@
           "image": "media/6vb7jlw-WhatsApp_Image_2026-12-17_at_01.30.32__1_.jpeg",
           "imageHeight": 0,
           "fit": "cover",
-          "caption": "Crédito: André Milone e Rafael Teixeira / INPE.",
+          "caption": "Crédito: Ted Leandro de Almeida / INPE.",
           "links": [
             {
               "label": "Ficha original",
@@ -312,21 +321,23 @@
         {
           "id": "491ef2fe68df",
           "type": "photo",
-          "title": "M27 · Nebulosa do Haltere",
+          "title": "NGC1763",
           "category": "Nebulosas",
-          "tag": "Acervo histórico",
+          "tag": "Extragaláctica",
           "span": 6,
-          "text": "Acervo histórico. C11 e CCD ST7XE, 23/09/2004. 20 exposições de 30 s.",
-          "image": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/divisao-astrofisica/miniobservatorio-astronomico/repositorio-de-imagens/1_grande_neb.jpg",
-          "imageHeight": 245,
-          "fit": "contain",
-          "caption": "Crédito: André Milone e Rafael Teixeira / INPE.",
+          "text": "Astrofotografia feita com os novos filtros Sloan do Miniobservatório.",
+          "image": "media/ymt705g-Astrofotografia_NGC1763.jpeg",
+          "imageHeight": 0,
+          "fit": "cover",
+          "caption": "Crédito: Ted Leandro de Almeida / INPE.",
           "links": [
             {
               "label": "Ficha original",
               "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/miniobservatorio-astronomico/nebulosas"
             }
-          ]
+          ],
+          "imageSlot": true,
+          "span16": 16
         },
         {
           "id": "fabd397cda95",
@@ -338,7 +349,8 @@
           "tag": "Galáxias",
           "imageSlot": true,
           "placeholder": "Imagem a inserir",
-          "imageHeight": 225
+          "imageHeight": 225,
+          "hidden": true
         },
         {
           "id": "d3099bb22de0",
@@ -350,7 +362,8 @@
           "tag": "Aglomerados",
           "imageSlot": true,
           "placeholder": "Imagem a inserir",
-          "imageHeight": 225
+          "imageHeight": 225,
+          "hidden": true
         },
         {
           "id": "b0d3ff278a14",
@@ -362,7 +375,8 @@
           "tag": "Planetas",
           "imageSlot": true,
           "placeholder": "Imagem a inserir",
-          "imageHeight": 225
+          "imageHeight": 225,
+          "hidden": true
         },
         {
           "id": "842bb2403512",
@@ -374,7 +388,8 @@
           "tag": "Sol",
           "imageSlot": true,
           "placeholder": "Imagem a inserir",
-          "imageHeight": 225
+          "imageHeight": 225,
+          "hidden": true
         },
         {
           "id": "cad3e6f6c622",
@@ -386,7 +401,8 @@
           "tag": "Composições",
           "imageSlot": true,
           "placeholder": "Imagem a inserir",
-          "imageHeight": 225
+          "imageHeight": 225,
+          "hidden": true
         },
         {
           "id": "7af9ee7630ce",
@@ -432,6 +448,25 @@
           "span": 12
         },
         {
+          "id": "b4e92d8a85f8",
+          "type": "card",
+          "title": "Técnicas de Astrofísica Observacional",
+          "text": "Atividade prática de observação no âmbito da disciplina AST-203-4 da pós-graduação em Astrofísica do INPE.",
+          "span": 4,
+          "tag": "2026.2",
+          "imageSlot": true,
+          "links": [
+            {
+              "label": "Página da disciplina",
+              "url": "https://monolipo.github.io/lectures/ast203_2026_ptbr.html"
+            }
+          ],
+          "image": "media/qh81trf-Disciplina_astro_2.jpeg",
+          "span16": 16,
+          "fit": "contain",
+          "imageAlign": "center"
+        },
+        {
           "id": "4111ddf54228",
           "type": "card",
           "title": "CIAA 2026",
@@ -458,21 +493,6 @@
             {
               "label": "Programação institucional",
               "url": "https://www.gov.br/inpe/pt-br/eventos/inpe-portas-abertas-2026/miniobservatorio-astronomico"
-            }
-          ]
-        },
-        {
-          "id": "b4e92d8a85f8",
-          "type": "card",
-          "title": "Técnicas de Astrofísica Observacional",
-          "text": "Atividade prática de observação no âmbito da disciplina AST-203-4 da pós-graduação em Astrofísica do INPE.",
-          "span": 4,
-          "tag": "2026.2",
-          "imageSlot": true,
-          "links": [
-            {
-              "label": "Página da disciplina",
-              "url": "https://monolipo.github.io/lectures/ast203_2026_ptbr.html"
             }
           ]
         }

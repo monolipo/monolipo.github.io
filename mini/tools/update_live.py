@@ -13,7 +13,7 @@ def number(v):
         v=float(v); return v if math.isfinite(v) else None
     except (ValueError,TypeError):return None
 def metar():
-    r=S.get('https://aviationweather.gov/api/data/metar',params={'ids':'SBSJ','format':'json','hours':48},timeout=45); r.raise_for_status()
+    r=S.get('https://aviationweather.gov/api/data/metar',params={'ids':'SBSJ','format':'json','hours':72},timeout=45); r.raise_for_status()
     if r.status_code==204:raise ValueError('No METAR records')
     data=r.json(); rows={}
     for item in data:
@@ -83,7 +83,7 @@ def satellite_options():
         except (ValueError,TypeError,OverflowError):return default
     color=str(d.get('satelliteBorderColor','#ffff00'))
     if not re.fullmatch(r'#[0-9a-fA-F]{6}',color):color='#ffff00'
-    return {'minutes':integer('satelliteMinutes',60,10,180),'diameter_km':integer('satelliteDiameterKm',0,0,5000),'borders':d.get('satelliteBorders') is True,'border_color':color,'frame_ms':integer('satelliteFrameMs',450,100,3000)}
+    return {'width':integer('satelliteWidth',720,320,1920),'height':integer('satelliteHeight',450,180,1080),'minutes':integer('satelliteMinutes',60,10,180),'diameter_km':integer('satelliteDiameterKm',0,0,5000),'borders':d.get('satelliteBorders') is True,'border_color':color,'frame_ms':integer('satelliteFrameMs',450,100,3000)}
 
 def scene_start(key):
     m=re.search(r'_s(\d{13})\d*_',key)
@@ -92,7 +92,7 @@ def scene_start(key):
 
 def satellite_grid(w,h,diameter, np, CRS, Transformer):
     if not diameter:
-        lon_extent,lat_extent=5.5,3.5
+        lon_extent,lat_extent=5.5,3.5*(h*720)/(w*450)
         xx,yy=np.meshgrid(np.linspace(LON-lon_extent,LON+lon_extent,w),np.linspace(LAT+lat_extent,LAT-lat_extent,h))
         def project(lon,lat):return (np.asarray(lon)-LON+lon_extent)/(2*lon_extent)*(w-1),(LAT+lat_extent-np.asarray(lat))/(2*lat_extent)*(h-1)
         return xx,yy,project
@@ -141,7 +141,7 @@ def satellite():
     last=scene_start(keys[-1]); cutoff=last-dt.timedelta(minutes=opts['minutes'])
     # Nominal 10-minute cadence: 60 minutes = six scenes, with gaps preserved.
     keys=[key for key in keys if cutoff<scene_start(key)<=last][-math.ceil(opts['minutes']/10):]
-    w,h=720,450;xx,yy,project=satellite_grid(w,h,opts['diameter_km'],np,CRS,Transformer)
+    w,h=opts['width'],opts['height'];xx,yy,project=satellite_grid(w,h,opts['diameter_km'],np,CRS,Transformer)
     overlay=None
     if opts['borders']:
         try:overlay=state_border_overlay(w,h,project,opts['border_color'],np,Image,ImageDraw)

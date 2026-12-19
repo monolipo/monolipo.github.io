@@ -132,7 +132,8 @@
           "type": "section",
           "title": "Equipamentos atuais",
           "text": "",
-          "span": 12
+          "span": 12,
+          "category": "Equipamentos Atuais"
         },
         {
           "id": "3095dd9974a1",
@@ -144,7 +145,9 @@
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 200,
-          "image": "media/027zs1c-Equipamentos_C11.jpeg"
+          "image": "media/027zs1c-Equipamentos_C11.jpeg",
+          "expandPhoto": true,
+          "category": "Equipamentos Atuais"
         },
         {
           "id": "d33cfe64795c",
@@ -156,7 +159,18 @@
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 200,
-          "image": "media/iojs5vs-Equipamentos_Montagem_Paramount.jpeg"
+          "image": "media/iojs5vs-Equipamentos_Montagem_Paramount.jpeg",
+          "expandPhoto": true,
+          "extraPhotos": [
+            {
+              "image": "media/l60kv92-Equipamentos_Montagem_Paramount_2.jpeg",
+              "caption": "",
+              "alt": ""
+            }
+          ],
+          "albumMode": "mosaic",
+          "photoGrid": "2x1",
+          "category": "Equipamentos Atuais"
         },
         {
           "id": "c5cb526be228",
@@ -168,7 +182,9 @@
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 200,
-          "image": "media/vfsq4mb-Equipamentos_ASI2600MM_Pro.jpeg"
+          "image": "media/vfsq4mb-Equipamentos_ASI2600MM_Pro.jpeg",
+          "expandPhoto": true,
+          "category": "Equipamentos Atuais"
         },
         {
           "id": "95938c89a512",
@@ -180,7 +196,8 @@
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 200,
-          "image": "media/qus4r48-Equipamentos_roda_de_filtros.jpeg"
+          "image": "media/qus4r48-Equipamentos_roda_de_filtros.jpeg",
+          "category": "Equipamentos Atuais"
         },
         {
           "id": "4f335bf2f461",
@@ -192,7 +209,8 @@
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 200,
-          "image": "media/m3fjdmu-Equipamentos_OAG.jpeg"
+          "image": "media/m3fjdmu-Equipamentos_OAG.jpeg",
+          "category": "Equipamentos Atuais"
         },
         {
           "id": "7c00f6e05a3d",
@@ -205,7 +223,8 @@
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 0,
           "image": "media/ox33aiu-Equipamentos_OTG_Suite.jpeg",
-          "span16": 16
+          "span16": 16,
+          "category": "Softwares de Controle"
         },
         {
           "id": "b931b4041bc4",
@@ -217,7 +236,17 @@
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 200,
-          "image": "media/wl52srv-Equipamentos_Allsky.jpeg"
+          "image": "media/wl52srv-Equipamentos_Allsky.jpeg",
+          "expandPhoto": true,
+          "extraPhotos": [
+            {
+              "image": "media/cpbtq4d-Equipamentos_Allsky_visao.jpeg",
+              "caption": "",
+              "alt": ""
+            }
+          ],
+          "albumMode": "mosaic",
+          "category": "Equipamentos Atuais"
         },
         {
           "id": "bd6148e594cf",
@@ -246,7 +275,8 @@
           "type": "section",
           "title": "Equipamentos anteriores",
           "text": "",
-          "span": 12
+          "span": 12,
+          "category": "Equipamentos anteriores"
         },
         {
           "id": "4c5e0558f80d",
@@ -257,7 +287,8 @@
           "tag": "Histórico",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 200,
+          "category": "Equipamentos anteriores"
         },
         {
           "id": "6c8de701b27e",
@@ -268,9 +299,18 @@
           "tag": "Histórico",
           "imageSlot": true,
           "placeholder": "Fotografia do equipamento",
-          "imageHeight": 200
+          "imageHeight": 200,
+          "category": "Equipamentos anteriores"
         }
-      ]
+      ],
+      "submenus": [],
+      "filters": true,
+      "categories": [
+        "Equipamentos Atuais",
+        "Equipamentos anteriores",
+        "Softwares de Controle"
+      ],
+      "showWeather": "yes"
     },
     "galeria": {
       "nav": "Galeria",
@@ -464,7 +504,32 @@
           "image": "media/qh81trf-Disciplina_astro_2.jpeg",
           "span16": 16,
           "fit": "contain",
-          "imageAlign": "center"
+          "imageAlign": "center",
+          "extraPhotos": [
+            {
+              "image": "media/sgg99p7-Disciplina_astro.jpeg",
+              "caption": "Turma da disciplina de Técnicas observacionais",
+              "alt": ""
+            },
+            {
+              "image": "media/bl7chc5-Disciplina_astro_3.jpeg",
+              "caption": "Ted, Felipe, João e Agenor",
+              "alt": ""
+            },
+            {
+              "image": "media/jo27dea-Disciplina_astro_4.jpeg",
+              "caption": "Helena e Lívia",
+              "alt": ""
+            },
+            {
+              "image": "media/0gfbjse-Disciplina_astro_5.jpeg",
+              "caption": "Felipe, Bruno e Maria Júlia",
+              "alt": ""
+            }
+          ],
+          "albumMode": "mosaic",
+          "photoGrid": "3x2",
+          "expandPhoto": true
         },
         {
           "id": "4111ddf54228",
@@ -892,7 +957,8 @@
             }
           ]
         }
-      ]
+      ],
+      "hideNav": false
     }
   },
   "brandImage": "media/5tbg8gc-logo_mini_alpha.png",

@@ -78,7 +78,8 @@
               "label": "Portal do Mini",
               "url": "https://www.gov.br/inpe/pt-br/area-conhecimento/engenharia-e-ciencias-espaciais/cgce/ciencia-espacial/astrofisica/miniobservatorio-astronomico"
             }
-          ]
+          ],
+          "expandPhoto": true
         },
         {
           "id": "3f1a7264f1bd",

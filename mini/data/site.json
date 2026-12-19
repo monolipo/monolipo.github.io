@@ -36,7 +36,8 @@
     "satelliteLabelColor": "#5789ff",
     "satelliteLabelSize": 12,
     "satelliteMinutes": 120,
-    "satelliteFrameMs": 200
+    "satelliteFrameMs": 100,
+    "satelliteHeight": 700
   },
   "pages": {
     "home": {

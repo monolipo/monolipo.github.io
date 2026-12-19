@@ -198,7 +198,8 @@
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 200,
           "image": "media/qus4r48-Equipamentos_roda_de_filtros.jpeg",
-          "category": "Equipamentos Atuais"
+          "category": "Equipamentos Atuais",
+          "expandPhoto": true
         },
         {
           "id": "4f335bf2f461",
@@ -211,7 +212,8 @@
           "placeholder": "Fotografia do equipamento",
           "imageHeight": 200,
           "image": "media/m3fjdmu-Equipamentos_OAG.jpeg",
-          "category": "Equipamentos Atuais"
+          "category": "Equipamentos Atuais",
+          "expandPhoto": true
         },
         {
           "id": "7c00f6e05a3d",
@@ -225,7 +227,8 @@
           "imageHeight": 0,
           "image": "media/ox33aiu-Equipamentos_OTG_Suite.jpeg",
           "span16": 16,
-          "category": "Softwares de Controle"
+          "category": "Softwares de Controle",
+          "expandPhoto": true
         },
         {
           "id": "b931b4041bc4",
@@ -569,11 +572,13 @@
       "title": "Condições de observação",
       "intro": "AllSky do Miniobservatório, observações do aeroporto de São José dos Campos e estimativas meteorológicas para a região.",
       "kicker": "MINI - INPE",
-      "theme": {},
+      "theme": {
+        "pageTitle": "#f5f5f5"
+      },
       "blocks": [
         {
           "id": "a83d2a12493c",
-          "type": "allsky",
+          "type": "jointsky",
           "title": "AllSky · Miniobservatório",
           "text": "Imagem e controles da página AllSky original.",
           "span": 12,
@@ -581,15 +586,6 @@
           "height": 820,
           "span16": 8,
           "allskyMode": "image"
-        },
-        {
-          "id": "a8f07322-5df1-47e1-8c96-dc96c8897ccd",
-          "type": "simallsky",
-          "title": "AllSky Simulada",
-          "text": "Imagem e controles da página AllSky simulada.",
-          "span16": 8,
-          "imageSlot": false,
-          "category": ""
         },
         {
           "id": "e8a1b21f5599",
@@ -607,7 +603,7 @@
               "url": "https://www.cptec.inpe.br/dsat/"
             }
           ],
-          "span16": 16
+          "span16": 8
         },
         {
           "id": "670d77933e04",
@@ -630,9 +626,10 @@
           "source": "auto",
           "chartTickMode": "count",
           "span16": 16,
-          "chartTickCount": 13,
+          "chartTickCount": 25,
           "chartWidth": 95,
-          "chartHeight": 130
+          "chartHeight": 130,
+          "historyHours": "48"
         },
         {
           "id": "613d4bd9f42c",

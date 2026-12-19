@@ -630,7 +630,7 @@
           "chartTickCount": 25,
           "chartWidth": 95,
           "chartHeight": 130,
-          "historyHours": "48"
+          "historyHours": "12"
         },
         {
           "id": "613d4bd9f42c",

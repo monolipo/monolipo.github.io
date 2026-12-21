@@ -538,21 +538,6 @@
           "expandPhoto": true
         },
         {
-          "id": "4111ddf54228",
-          "type": "card",
-          "title": "CIAA 2026",
-          "text": "Atividade no Miniobservatório durante o Curso de Introdução à Astronomia e Astrofísica.",
-          "span": 4,
-          "tag": "2026",
-          "imageSlot": true,
-          "links": [
-            {
-              "label": "Programa",
-              "url": "https://www.gov.br/inpe/pt-br/eventos/ciaa-2026/programa"
-            }
-          ]
-        },
-        {
           "id": "f7f382874577",
           "type": "card",
           "title": "INPE Portas Abertas 2026",
@@ -565,7 +550,68 @@
               "label": "Programação institucional",
               "url": "https://www.gov.br/inpe/pt-br/eventos/inpe-portas-abertas-2026/miniobservatorio-astronomico"
             }
-          ]
+          ],
+          "image": "media/qr46fm0-Evento_INPE_portas_abertas_sol.jpeg",
+          "extraPhotos": [
+            {
+              "image": "media/a9gk17m-Evento_INPE_portas_abertas.jpeg",
+              "caption": "",
+              "alt": ""
+            },
+            {
+              "image": "media/jqo0hji-Eventos_INPE_portas_abertas_Sol2.jpeg",
+              "caption": "",
+              "alt": ""
+            }
+          ],
+          "span16": 16,
+          "albumMode": "mosaic",
+          "photoGrid": "3x1",
+          "caption": "",
+          "alt": "",
+          "expandPhoto": true
+        },
+        {
+          "id": "4111ddf54228",
+          "type": "card",
+          "title": "Visita da DIAST",
+          "text": "Primeira visita técnica da Divisão de Astrofísica (DIAST) ao Miniobservatório Astronômico depois da implementação e comissionamento dos novos equipamentos",
+          "span": 4,
+          "tag": "2026",
+          "imageSlot": true,
+          "links": [
+            {
+              "label": "Programa",
+              "url": "https://www.gov.br/inpe/pt-br/eventos/ciaa-2026/programa"
+            }
+          ],
+          "span16": 16,
+          "expandPhoto": true,
+          "image": "media/mgpjqzt-Eventos_DIAST_ted2.jpeg",
+          "extraPhotos": [
+            {
+              "image": "media/65aht6v-Eventos_DIAST_Ted_e_Andre.jpeg",
+              "caption": "",
+              "alt": ""
+            },
+            {
+              "image": "media/qpr23h3-Eventos_DIAST_Ted.jpeg",
+              "caption": "",
+              "alt": ""
+            },
+            {
+              "image": "media/cb05yzk-Eventos_DIAST_2.jpeg",
+              "caption": "",
+              "alt": ""
+            },
+            {
+              "image": "media/yvqb23r-Evento_DIAST.jpeg",
+              "caption": "",
+              "alt": ""
+            }
+          ],
+          "albumMode": "mosaic",
+          "photoGrid": "3x2"
         }
       ]
     },

@@ -947,6 +947,35 @@
           "title": "Apoio Técnico",
           "text": "",
           "span": 12
+        },
+        {
+          "id": "313a25c4-c115-4223-9933-a55dec35ef9e",
+          "type": "section",
+          "title": "Fotos da equipe",
+          "text": "",
+          "span16": 16,
+          "imageSlot": false,
+          "category": ""
+        },
+        {
+          "id": "16d6ae30-999e-4db9-ac46-e2cd1a4887a2",
+          "type": "photo",
+          "title": "Momentos de 2026",
+          "text": "",
+          "span16": 16,
+          "imageSlot": true,
+          "category": "",
+          "image": "media/u58fgt7-Equipe.jpeg",
+          "extraPhotos": [
+            {
+              "image": "media/gss12m8-Equipe_2.jpeg",
+              "caption": "",
+              "alt": ""
+            }
+          ],
+          "albumMode": "mosaic",
+          "caption": "",
+          "alt": ""
         }
       ]
     },

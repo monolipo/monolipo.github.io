@@ -1,0 +1,1126 @@
+{
+  "station": "SBSJ",
+  "updated": "2026-12-26T15:43:16.670482+00:00",
+  "observations": [
+    {
+      "time": "2026-12-23T16:00:00+00:00",
+      "temperature": 34.0,
+      "dewpoint": 21.0,
+      "humidity": 46.70734273672021,
+      "wind": 11.112,
+      "gust": null,
+      "direction": 230.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4800.0
+        },
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        }
+      ],
+      "raw": "METAR SBSJ 231600Z 23006KT 170V270 9999 FEW048 FEW050TCU 34/21 Q1015"
+    },
+    {
+      "time": "2026-12-23T17:00:00+00:00",
+      "temperature": 35.0,
+      "dewpoint": 21.0,
+      "humidity": 44.180823739166094,
+      "wind": 14.816,
+      "gust": null,
+      "direction": 280.0,
+      "pressure": 1014.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 4000.0
+        },
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 231700Z 28008KT 9999 SCT040 FEW045TCU 35/21 Q1014"
+    },
+    {
+      "time": "2026-12-23T18:00:00+00:00",
+      "temperature": 36.0,
+      "dewpoint": 20.0,
+      "humidity": 39.307015133883105,
+      "wind": 11.112,
+      "gust": null,
+      "direction": 250.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 4000.0
+        },
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 231800Z 25006KT 9999 SCT040 FEW045TCU 36/20 Q1013"
+    },
+    {
+      "time": "2026-12-23T19:00:00+00:00",
+      "temperature": 34.0,
+      "dewpoint": 23.0,
+      "humidity": 52.76574284376031,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 320.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        },
+        {
+          "cover": "SCT",
+          "base": 6600.0
+        }
+      ],
+      "raw": "METAR SBSJ 231900Z 32007KT 280V040 9999 FEW050TCU SCT066 34/23 Q1013"
+    },
+    {
+      "time": "2026-12-23T19:07:00+00:00",
+      "temperature": 32.0,
+      "dewpoint": 22.0,
+      "humidity": 55.56458760321053,
+      "wind": 16.668,
+      "gust": null,
+      "direction": 360.0,
+      "pressure": 1013.0,
+      "weather": "TSRA",
+      "visibility": "4.35",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        },
+        {
+          "cover": "BKN",
+          "base": 6600.0
+        }
+      ],
+      "raw": "SPECI SBSJ 231907Z COR 36009KT 7000 TSRA FEW050CB BKN066 32/22 Q1013"
+    },
+    {
+      "time": "2026-12-23T19:11:00+00:00",
+      "temperature": 32.0,
+      "dewpoint": 22.0,
+      "humidity": 55.56458760321053,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 20.0,
+      "pressure": 1013.0,
+      "weather": "TSRA",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 2300.0
+        },
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        },
+        {
+          "cover": "BKN",
+          "base": 6600.0
+        }
+      ],
+      "raw": "SPECI SBSJ 231911Z 02007KT 9999 1700SW R34///// R16/P2000 TSRA BKN023 FEW050CB BKN066 32/22 Q1013 RETSRA"
+    },
+    {
+      "time": "2026-12-23T20:00:00+00:00",
+      "temperature": 25.0,
+      "dewpoint": 20.0,
+      "humidity": 73.8025121880607,
+      "wind": 24.076,
+      "gust": 48.152,
+      "direction": 170.0,
+      "pressure": 1014.0,
+      "weather": "-TSRA",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 2500.0
+        },
+        {
+          "cover": "FEW",
+          "base": 4000.0
+        },
+        {
+          "cover": "BKN",
+          "base": 8100.0
+        }
+      ],
+      "raw": "METAR SBSJ 232000Z COR 17013G26KT 9999 2200SW -TSRA BKN025 FEW040CB BKN081 25/20 Q1014 RETSRA"
+    },
+    {
+      "time": "2026-12-23T21:00:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 20.0,
+      "humidity": 83.22381284256232,
+      "wind": 16.668,
+      "gust": null,
+      "direction": 230.0,
+      "pressure": 1015.0,
+      "weather": "TS VCSH",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1100.0
+        },
+        {
+          "cover": "FEW",
+          "base": 4000.0
+        },
+        {
+          "cover": "BKN",
+          "base": 8100.0
+        }
+      ],
+      "raw": "METAR SBSJ 232100Z 23009KT 9999 TS VCSH FEW011 FEW040CB BKN081 23/20 Q1015 RETS"
+    },
+    {
+      "time": "2026-12-23T22:00:00+00:00",
+      "temperature": 24.0,
+      "dewpoint": 20.0,
+      "humidity": 78.3540921272656,
+      "wind": 7.408,
+      "gust": null,
+      "direction": 300.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 3000.0
+        },
+        {
+          "cover": "BKN",
+          "base": 8100.0
+        }
+      ],
+      "raw": "METAR SBSJ 232200Z 30004KT 250V010 9999 SCT030 BKN081 24/20 Q1016 RETS"
+    },
+    {
+      "time": "2026-12-23T23:00:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 20.0,
+      "humidity": 83.22381284256232,
+      "wind": 3.704,
+      "gust": null,
+      "direction": null,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 232300Z VRB02KT CAVOK 23/20 Q1017"
+    },
+    {
+      "time": "2026-12-24T00:00:00+00:00",
+      "temperature": 24.0,
+      "dewpoint": 20.0,
+      "humidity": 78.3540921272656,
+      "wind": 0.0,
+      "gust": null,
+      "direction": 0.0,
+      "pressure": 1017.0,
+      "weather": "VCTS",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4000.0
+        }
+      ],
+      "raw": "METAR SBSJ 240000Z 00000KT 9999 VCTS FEW040CB 24/20 Q1017"
+    },
+    {
+      "time": "2026-12-24T01:00:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 21.0,
+      "humidity": 88.51830793896134,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 170.0,
+      "pressure": 1018.0,
+      "weather": "-TSRA",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4000.0
+        },
+        {
+          "cover": "SCT",
+          "base": 6600.0
+        }
+      ],
+      "raw": "METAR SBSJ 240100Z 17007KT 9999 -TSRA FEW040CB SCT066 23/21 Q1018"
+    },
+    {
+      "time": "2026-12-24T02:00:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 20.0,
+      "humidity": 83.22381284256232,
+      "wind": 7.408,
+      "gust": null,
+      "direction": 350.0,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 240200Z 35004KT CAVOK 23/20 Q1017 RETS"
+    },
+    {
+      "time": "2026-12-24T02:30:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 21.0,
+      "humidity": 88.51830793896134,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 30.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "SPECI SBSJ 240230Z 03002KT CAVOK 23/21 Q1016"
+    },
+    {
+      "time": "2026-12-24T08:00:00+00:00",
+      "temperature": 21.0,
+      "dewpoint": 20.0,
+      "humidity": 94.01875700103768,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 220.0,
+      "pressure": 1014.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 240800Z 22003KT CAVOK 21/20 Q1014"
+    },
+    {
+      "time": "2026-12-24T09:00:00+00:00",
+      "temperature": 20.0,
+      "dewpoint": 20.0,
+      "humidity": 100,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 190.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 240900Z 19003KT CAVOK 20/20 Q1015"
+    },
+    {
+      "time": "2026-12-24T10:00:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 21.0,
+      "humidity": 88.51830793896134,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 210.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 241000Z 21003KT CAVOK 23/21 Q1016"
+    },
+    {
+      "time": "2026-12-24T11:00:00+00:00",
+      "temperature": 25.0,
+      "dewpoint": 21.0,
+      "humidity": 78.49764721655077,
+      "wind": 1.852,
+      "gust": null,
+      "direction": null,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 241100Z VRB01KT CAVOK 25/21 Q1016"
+    },
+    {
+      "time": "2026-12-24T12:00:00+00:00",
+      "temperature": 27.0,
+      "dewpoint": 22.0,
+      "humidity": 74.13724053720264,
+      "wind": 3.704,
+      "gust": null,
+      "direction": null,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 241200Z VRB02KT CAVOK 27/22 Q1017"
+    },
+    {
+      "time": "2026-12-24T13:00:00+00:00",
+      "temperature": 29.0,
+      "dewpoint": 22.0,
+      "humidity": 65.9764050234237,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 170.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 241300Z 17003KT 080V220 CAVOK 29/22 Q1016"
+    },
+    {
+      "time": "2026-12-24T14:00:00+00:00",
+      "temperature": 32.0,
+      "dewpoint": 23.0,
+      "humidity": 59.04479527455803,
+      "wind": 5.556,
+      "gust": null,
+      "direction": null,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 241400Z VRB03KT 9999 FEW045 32/23 Q1016"
+    },
+    {
+      "time": "2026-12-24T15:00:00+00:00",
+      "temperature": 33.0,
+      "dewpoint": 23.0,
+      "humidity": 55.80567844118911,
+      "wind": 7.408,
+      "gust": null,
+      "direction": 180.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 241500Z 18004KT 110V250 9999 FEW045 33/23 Q1016"
+    },
+    {
+      "time": "2026-12-24T16:00:00+00:00",
+      "temperature": 35.0,
+      "dewpoint": 22.0,
+      "humidity": 46.96963437807199,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 240.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 241600Z 24007KT 9999 SCT045 35/22 Q1015"
+    },
+    {
+      "time": "2026-12-24T17:00:00+00:00",
+      "temperature": 35.0,
+      "dewpoint": 20.0,
+      "humidity": 41.53826131238334,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 270.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 241700Z 27007KT 9999 SCT045 35/20 Q1015"
+    },
+    {
+      "time": "2026-12-24T18:00:00+00:00",
+      "temperature": 36.0,
+      "dewpoint": 21.0,
+      "humidity": 41.80763114476111,
+      "wind": 9.26,
+      "gust": null,
+      "direction": 200.0,
+      "pressure": 1014.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 4500.0
+        },
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        }
+      ],
+      "raw": "METAR SBSJ 241800Z 20005KT 9999 SCT045 FEW050TCU 36/21 Q1014"
+    },
+    {
+      "time": "2026-12-24T18:45:00+00:00",
+      "temperature": 31.0,
+      "dewpoint": 21.0,
+      "humidity": 55.321861254558726,
+      "wind": 24.076,
+      "gust": null,
+      "direction": 320.0,
+      "pressure": 1015.0,
+      "weather": "-TSRA",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 4500.0
+        },
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        }
+      ],
+      "raw": "SPECI SBSJ 241845Z 32013KT 9999 -TSRA BKN045 FEW050CB 31/21 Q1015"
+    },
+    {
+      "time": "2026-12-24T19:00:00+00:00",
+      "temperature": 30.0,
+      "dewpoint": 20.0,
+      "humidity": 55.07749010874436,
+      "wind": 20.372,
+      "gust": 42.596000000000004,
+      "direction": 330.0,
+      "pressure": 1015.0,
+      "weather": "TSGR",
+      "visibility": "0.93",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 4500.0
+        },
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        }
+      ],
+      "raw": "METAR SBSJ 241900Z COR 33011G23KT 1500 R34/0500 R16/P2000 TSGR BKN045 FEW050CB 30/20 Q1015 RETS"
+    },
+    {
+      "time": "2026-12-24T19:10:00+00:00",
+      "temperature": 25.0,
+      "dewpoint": 22.0,
+      "humidity": 83.45262666598398,
+      "wind": 14.816,
+      "gust": null,
+      "direction": 360.0,
+      "pressure": 1014.0,
+      "weather": "-TSRA",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 4500.0
+        },
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        }
+      ],
+      "raw": "SPECI SBSJ 241910Z 36008KT 310V050 9999 -TSRA BKN045 FEW050CB 25/22 Q1014 RETSGR"
+    },
+    {
+      "time": "2026-12-24T19:27:00+00:00",
+      "temperature": 27.0,
+      "dewpoint": 23.0,
+      "humidity": 78.78071949348664,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 310.0,
+      "pressure": 1014.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        },
+        {
+          "cover": "SCT",
+          "base": 5000.0
+        }
+      ],
+      "raw": "SPECI SBSJ 241927Z 31007KT 9999 FEW045TCU SCT050 27/23 Q1014 RETS"
+    },
+    {
+      "time": "2026-12-24T20:00:00+00:00",
+      "temperature": 27.0,
+      "dewpoint": 24.0,
+      "humidity": 83.67695517522091,
+      "wind": 0.0,
+      "gust": null,
+      "direction": 0.0,
+      "pressure": 1014.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 242000Z 00000KT CAVOK 27/24 Q1014"
+    },
+    {
+      "time": "2026-12-24T21:00:00+00:00",
+      "temperature": 27.0,
+      "dewpoint": 23.0,
+      "humidity": 78.78071949348664,
+      "wind": 9.26,
+      "gust": null,
+      "direction": 140.0,
+      "pressure": 1016.0,
+      "weather": "TS",
+      "visibility": "4.97",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        },
+        {
+          "cover": "BKN",
+          "base": 6600.0
+        }
+      ],
+      "raw": "METAR SBSJ 242100Z 14005KT 070V180 8000 TS FEW050CB BKN066 27/23 Q1016"
+    },
+    {
+      "time": "2026-12-24T22:00:00+00:00",
+      "temperature": 27.0,
+      "dewpoint": 22.0,
+      "humidity": 74.13724053720264,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 170.0,
+      "pressure": 1017.0,
+      "weather": "TS VCSH",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 5000.0
+        },
+        {
+          "cover": "BKN",
+          "base": 10000.0
+        }
+      ],
+      "raw": "METAR SBSJ 242200Z 17007KT 9999 TS VCSH FEW050CB BKN100 27/22 Q1017"
+    },
+    {
+      "time": "2026-12-24T23:00:00+00:00",
+      "temperature": 24.0,
+      "dewpoint": 20.0,
+      "humidity": 78.3540921272656,
+      "wind": 7.408,
+      "gust": null,
+      "direction": 70.0,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 242300Z 07004KT CAVOK 24/20 Q1017 RETS"
+    },
+    {
+      "time": "2026-12-25T00:00:00+00:00",
+      "temperature": 24.0,
+      "dewpoint": 21.0,
+      "humidity": 83.33878752130364,
+      "wind": 1.852,
+      "gust": null,
+      "direction": 330.0,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 250000Z 33001KT CAVOK 24/21 Q1017"
+    },
+    {
+      "time": "2026-12-25T01:00:00+00:00",
+      "temperature": 24.0,
+      "dewpoint": 21.0,
+      "humidity": 83.33878752130364,
+      "wind": 1.852,
+      "gust": null,
+      "direction": 230.0,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 250100Z 23001KT CAVOK 24/21 Q1017"
+    },
+    {
+      "time": "2026-12-25T02:00:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 21.0,
+      "humidity": 88.51830793896134,
+      "wind": 0.0,
+      "gust": null,
+      "direction": 0.0,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 250200Z 00000KT CAVOK 23/21 Q1017"
+    },
+    {
+      "time": "2026-12-25T02:30:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 21.0,
+      "humidity": 88.51830793896134,
+      "wind": 0.0,
+      "gust": null,
+      "direction": 0.0,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "SPECI SBSJ 250230Z 00000KT CAVOK 23/21 Q1017"
+    },
+    {
+      "time": "2026-12-25T08:30:00+00:00",
+      "temperature": 21.0,
+      "dewpoint": 20.0,
+      "humidity": 94.01875700103768,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 140.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "SPECI SBSJ 250830Z 14002KT CAVOK 21/20 Q1015"
+    },
+    {
+      "time": "2026-12-25T09:00:00+00:00",
+      "temperature": 21.0,
+      "dewpoint": 20.0,
+      "humidity": 94.01875700103768,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 260.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 250900Z 26002KT CAVOK 21/20 Q1016"
+    },
+    {
+      "time": "2026-12-25T10:00:00+00:00",
+      "temperature": 24.0,
+      "dewpoint": 21.0,
+      "humidity": 83.33878752130364,
+      "wind": 1.852,
+      "gust": null,
+      "direction": 320.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 251000Z 32001KT CAVOK 24/21 Q1016"
+    },
+    {
+      "time": "2026-12-25T11:00:00+00:00",
+      "temperature": 26.0,
+      "dewpoint": 21.0,
+      "humidity": 73.97062900551056,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 200.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 251100Z 20002KT CAVOK 26/21 Q1016"
+    },
+    {
+      "time": "2026-12-25T12:00:00+00:00",
+      "temperature": 28.0,
+      "dewpoint": 22.0,
+      "humidity": 69.92284655824665,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 270.0,
+      "pressure": 1017.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 251200Z 27002KT CAVOK 28/22 Q1017"
+    },
+    {
+      "time": "2026-12-25T13:00:00+00:00",
+      "temperature": 30.0,
+      "dewpoint": 21.0,
+      "humidity": 58.58138510397075,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 230.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 251300Z 23002KT CAVOK 30/21 Q1016"
+    },
+    {
+      "time": "2026-12-25T14:00:00+00:00",
+      "temperature": 31.0,
+      "dewpoint": 22.0,
+      "humidity": 58.81392369643709,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 340.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 251400Z 34003KT CAVOK 31/22 Q1016"
+    },
+    {
+      "time": "2026-12-25T15:00:00+00:00",
+      "temperature": 33.0,
+      "dewpoint": 21.0,
+      "humidity": 49.398242289998336,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 210.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 251500Z 21003KT CAVOK 33/21 Q1015"
+    },
+    {
+      "time": "2026-12-25T16:00:00+00:00",
+      "temperature": 34.0,
+      "dewpoint": 20.0,
+      "humidity": 43.913663069278805,
+      "wind": 7.408,
+      "gust": null,
+      "direction": 330.0,
+      "pressure": 1014.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 251600Z 33004KT 9999 FEW045 34/20 Q1014"
+    },
+    {
+      "time": "2026-12-25T17:00:00+00:00",
+      "temperature": 35.0,
+      "dewpoint": 20.0,
+      "humidity": 41.53826131238334,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 160.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 251700Z 16003KT 9999 FEW045 35/20 Q1013"
+    },
+    {
+      "time": "2026-12-25T18:00:00+00:00",
+      "temperature": 35.0,
+      "dewpoint": 19.0,
+      "humidity": 39.035377267737374,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 130.0,
+      "pressure": 1012.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 251800Z 13003KT 9999 FEW045 35/19 Q1012"
+    },
+    {
+      "time": "2026-12-25T19:00:00+00:00",
+      "temperature": 35.0,
+      "dewpoint": 21.0,
+      "humidity": 44.180823739166094,
+      "wind": 11.112,
+      "gust": null,
+      "direction": 110.0,
+      "pressure": 1012.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 4500.0
+        }
+      ],
+      "raw": "METAR SBSJ 251900Z 11006KT 9999 FEW045 35/21 Q1012"
+    },
+    {
+      "time": "2026-12-25T20:00:00+00:00",
+      "temperature": 35.0,
+      "dewpoint": 21.0,
+      "humidity": 44.180823739166094,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 140.0,
+      "pressure": 1012.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 252000Z 14007KT CAVOK 35/21 Q1012"
+    },
+    {
+      "time": "2026-12-25T21:00:00+00:00",
+      "temperature": 32.0,
+      "dewpoint": 21.0,
+      "humidity": 52.26545370306257,
+      "wind": 24.076,
+      "gust": null,
+      "direction": 120.0,
+      "pressure": 1012.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 252100Z 12013KT CAVOK 32/21 Q1012"
+    },
+    {
+      "time": "2026-12-25T22:00:00+00:00",
+      "temperature": 29.0,
+      "dewpoint": 21.0,
+      "humidity": 62.05907199151088,
+      "wind": 12.964,
+      "gust": null,
+      "direction": 160.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 252200Z 16007KT CAVOK 29/21 Q1013"
+    },
+    {
+      "time": "2026-12-25T23:00:00+00:00",
+      "temperature": 28.0,
+      "dewpoint": 22.0,
+      "humidity": 69.92284655824665,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 50.0,
+      "pressure": 1014.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 252300Z 05002KT CAVOK 28/22 Q1014"
+    },
+    {
+      "time": "2026-12-26T00:00:00+00:00",
+      "temperature": 28.0,
+      "dewpoint": 21.0,
+      "humidity": 65.77119451823714,
+      "wind": 9.26,
+      "gust": null,
+      "direction": 190.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 260000Z 19005KT CAVOK 28/21 Q1015"
+    },
+    {
+      "time": "2026-12-26T01:00:00+00:00",
+      "temperature": 27.0,
+      "dewpoint": 21.0,
+      "humidity": 69.73535987777385,
+      "wind": 7.408,
+      "gust": null,
+      "direction": 180.0,
+      "pressure": 1016.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 260100Z 18004KT CAVOK 27/21 Q1016"
+    },
+    {
+      "time": "2026-12-26T02:00:00+00:00",
+      "temperature": 26.0,
+      "dewpoint": 22.0,
+      "humidity": 78.6398510724195,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 230.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 260200Z 23002KT CAVOK 26/22 Q1015"
+    },
+    {
+      "time": "2026-12-26T02:30:00+00:00",
+      "temperature": 25.0,
+      "dewpoint": 22.0,
+      "humidity": 83.45262666598398,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 250.0,
+      "pressure": 1015.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "SPECI SBSJ 260230Z 25002KT CAVOK 25/22 Q1015"
+    },
+    {
+      "time": "2026-12-26T08:30:00+00:00",
+      "temperature": 23.0,
+      "dewpoint": 22.0,
+      "humidity": 94.10581804007526,
+      "wind": 0.0,
+      "gust": null,
+      "direction": 0.0,
+      "pressure": 1012.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "SPECI SBSJ 260830Z 00000KT CAVOK 23/22 Q1012"
+    },
+    {
+      "time": "2026-12-26T09:00:00+00:00",
+      "temperature": 24.0,
+      "dewpoint": 22.0,
+      "humidity": 88.59935257199315,
+      "wind": 0.0,
+      "gust": null,
+      "direction": 0.0,
+      "pressure": 1012.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 260900Z 00000KT CAVOK 24/22 Q1012"
+    },
+    {
+      "time": "2026-12-26T10:00:00+00:00",
+      "temperature": 26.0,
+      "dewpoint": 22.0,
+      "humidity": 78.6398510724195,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 50.0,
+      "pressure": 1012.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 261000Z 05002KT CAVOK 26/22 Q1012"
+    },
+    {
+      "time": "2026-12-26T11:00:00+00:00",
+      "temperature": 28.0,
+      "dewpoint": 22.0,
+      "humidity": 69.92284655824665,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 30.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 261100Z 03002KT CAVOK 28/22 Q1013"
+    },
+    {
+      "time": "2026-12-26T12:00:00+00:00",
+      "temperature": 30.0,
+      "dewpoint": 22.0,
+      "humidity": 62.279197326402645,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 320.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 261200Z 32002KT CAVOK 30/22 Q1013"
+    },
+    {
+      "time": "2026-12-26T13:00:00+00:00",
+      "temperature": 32.0,
+      "dewpoint": 22.0,
+      "humidity": 55.56458760321053,
+      "wind": 3.704,
+      "gust": null,
+      "direction": 270.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 261300Z 27002KT CAVOK 32/22 Q1013"
+    },
+    {
+      "time": "2026-12-26T14:00:00+00:00",
+      "temperature": 33.0,
+      "dewpoint": 22.0,
+      "humidity": 52.516390209894936,
+      "wind": 5.556,
+      "gust": null,
+      "direction": 260.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 261400Z 26003KT CAVOK 33/22 Q1013"
+    },
+    {
+      "time": "2026-12-26T15:00:00+00:00",
+      "temperature": 34.0,
+      "dewpoint": 21.0,
+      "humidity": 46.70734273672021,
+      "wind": 11.112,
+      "gust": null,
+      "direction": 270.0,
+      "pressure": 1013.0,
+      "weather": "",
+      "visibility": "6+",
+      "clouds": [],
+      "raw": "METAR SBSJ 261500Z 27006KT 170V310 CAVOK 34/21 Q1013"
+    }
+  ]
+}
